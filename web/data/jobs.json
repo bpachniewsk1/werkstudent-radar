@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-28T22:29:30+00:00",
+ "updated_at": "2026-11-29T13:24:01+00:00",
  "radius": 40,
- "count": 107,
+ "count": 105,
  "jobs": [
   {
    "id": "20478-2377909-S",
@@ -424,59 +424,6 @@
     "student": 1.0
    },
    "fit": 78,
-   "first_seen": "2026-10-05T13:16:11+00:00",
-   "initial": true
-  },
-  {
-   "id": "10000-1206617270-S",
-   "title": "Wir suchen Unterstützung im Onlinehandel / Marktplatzmanagement - Student, Teil- oder Vollzeit",
-   "company": "Derwerbeladen Thomas Schupke",
-   "city": "Dresden",
-   "district": "",
-   "plz": "01159",
-   "street": "Schillingstr. 9",
-   "lat": 51.042294,
-   "lon": 13.7008395,
-   "distance_km": 6,
-   "profession": "Onlinemarketing-Manager/in",
-   "type": "ARBEIT",
-   "hours_min": null,
-   "hours_max": null,
-   "hours_snippet": null,
-   "hours_estimated": false,
-   "dual_study": false,
-   "full_time": false,
-   "minijob": false,
-   "homeoffice": false,
-   "salary": null,
-   "start": "2026-11-05",
-   "published": "2026-05-27",
-   "updated": "2026-11-05T11:44:17.996",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206617270-S",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206617270-S",
-   "external": false,
-   "source": {
-    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206617270-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTAwMDAtMTIwNjYxNzI3MC1T",
-    "reference": "10000-1206617270-S",
-    "published_by": "arbeitsagentur.de",
-    "published_by_url": "https://www.arbeitsagentur.de",
-    "direct": true,
-    "original_url": null,
-    "original_site": "arbeitsagentur.de",
-    "fetched_at": "2026-11-05T12:20:34+00:00"
-   },
-   "description": "### Wir suchen Unterstützung im Onlinehandel / Marktplatzmanagement (Standort Dresden) > Student, Teil- oder Vollzeit\n\n**dercomputerladen sucht Unterstützung beim Anlegen und Optimieren von Artikeln auf verschiedenen Online-Marktplätzen wie Amazon, eBay, OTTO & Co.**\n\n**Dabei geht es vor allem um:**\n\n**• Anlegen neuer Produkte**\n**• Pflege von Artikeldaten**\n**• Optimierung von Titeln, Beschreibungen und Bulletpoints**\n**• Unterstützung bei Bildern, Keywords und Produkttexten**\n**• Einsatz von KI-Tools, um Artikel schneller, besser und strukturierter zu erstellen**\n\n**Besonders wichtig ist uns, dass du offen für moderne Arbeitsweisen bist und das Thema Künstliche Intelligenz nicht nur spannend findest, sondern aktiv im Arbeitsalltag einsetzen möchtest.**\n\n**Wir suchen bevorzugt eine Halbtagskraft, einen Studenten oder eine Studentin, gern auch als Werkstudent/in oder auf Stundenbasis.**\n\n**Du solltest mitbringen:**\n\n**• gutes Gefühl für Texte, Produkte und Onlinehandel**\n**• sicherer Umgang mit dem PC**\n**• Interesse an E-Commerce und Online-Marktplätzen**\n**• Bereitschaft, mit KI-Tools zu arbeiten**\n**• strukturierte und zuverlässige Arbeitsweise**\n\n**Vorkenntnisse im Bereich Amazon, eBay oder OTTO sind von Vorteil, aber kein Muss. Wichtig ist uns, dass du Lust hast, dich einzuarbeiten und digitale Prozesse mitzugestalten.**",
-   "is_student_job": true,
-   "category": "Marketing & Communication",
-   "emoji": "📣",
-   "scores": {
-    "econ": 0.77,
-    "hours": 0.55,
-    "student": 1.0
-   },
-   "fit": 75,
    "first_seen": "2026-10-05T13:16:11+00:00",
    "initial": true
   },
@@ -1645,59 +1592,6 @@
    "fit": 33,
    "first_seen": "2026-11-25T14:22:07+00:00",
    "initial": false
-  },
-  {
-   "id": "20403-204562688-S",
-   "title": "Aushilfe (w/m/d)",
-   "company": "GALERIA S.à r.l. & Co. KG Nordrhein-Westfalen - Verwaltung",
-   "city": "Dresden",
-   "district": "",
-   "plz": "01069",
-   "street": "",
-   "lat": 51.039663096,
-   "lon": 13.73630862,
-   "distance_km": 4,
-   "profession": "Helfer/in - Verkauf",
-   "type": "PRAKTIKUM_TRAINEE",
-   "hours_min": null,
-   "hours_max": null,
-   "hours_snippet": null,
-   "hours_estimated": false,
-   "dual_study": false,
-   "full_time": true,
-   "minijob": false,
-   "homeoffice": false,
-   "salary": null,
-   "start": "2026-08-30",
-   "published": "2026-08-30",
-   "updated": "2026-08-30T18:35:29.451",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20403-204562688-S",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20403-204562688-S",
-   "external": false,
-   "source": {
-    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20403-204562688-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MjA0MDMtMjA0NTYyNjg4LVM=",
-    "reference": "20403-204562688-S",
-    "published_by": "GALERIA S.à r.l. & Co. KG",
-    "published_by_url": "https://karriere.galeria.de",
-    "direct": false,
-    "original_url": null,
-    "original_site": "arbeitsagentur.de",
-    "fetched_at": "2026-10-05T13:42:56+00:00"
-   },
-   "description": "Du bist Student, Schüler oder Quereinsteiger und suchst\neinen Nebenjob oder Minijob mit flexiblen Einsatzmöglichkeiten? Dann bist du\nbei GALERIA genau richtig! Wir suchen engagierte und zuverlässige studentische Aushilfen,\nVerkaufshilfen, Werkstudenten oder Verkaufsunterstützer in Teil- und Vollzeit, die Lust haben, unser Team in der GALERIA Filiale in ihrer Nähe zu\nunterstützen. Lass dich von unserer Begeisterung anstecken und gestalte mit uns das Warenhaus der Zukunft.\nDeine Aufgaben\n- Verkauf &ndash; Wünscheversteher & Wünscheerfüller: Du bist Ansprechpartner für unsere Kunden und berätst sie zu unserer großen Auswahl an Produkten & Services.\n- Kasse &ndash; Das Geld geht über deinen Tisch: Du sorgst an der Kasse für einen reibungslosen Abschluss des Einkaufs.\n- Warenverräumung &ndash; Ohne dich bewegt sich hier\nnichts: Unsere Produkte werden von dir für den Verkauf vorbereitet und das\nErscheinungsbild der Verkaufsfläche hast du immer im Blick.\n\nIhr Profil\n\n- Ausgeprägte Kundenorientierung und serviceorientiertes Handeln \n- Leidenschaft für den Einzelhandel und Interesse am Verkauf\n- Kommunikations- und Organisationstalent\n- Idealerweise erste Erfahrungen als Aushilfe oder Mitarbeiter im Einzelhandel, der Gastronomie oder in der Logistik\n\nWir Bieten\n\n- Faire Bezahlung\n- Gute Work-Life-Balance mit minutengenauer Zeiterfassung, transparenter Einsatzplanung und flexiblen Einsatzzeiten\n- Attraktive Personalrabatte sowie Mitarbeiterangebote über Corporate Benefits\n- Spannende Karrieremöglichkeiten durch flache Hierarchien",
-   "is_student_job": true,
-   "category": "HR & People",
-   "emoji": "👥",
-   "scores": {
-    "econ": 0.08,
-    "hours": 0.55,
-    "student": 1.0
-   },
-   "fit": 33,
-   "first_seen": "2026-10-05T13:16:11+00:00",
-   "initial": true
   },
   {
    "id": "19220-bf71258e6f7de9d5-S",
@@ -5039,7 +4933,7 @@
    "initial": true
   },
   {
-   "id": "11956-3062061794178801-S",
+   "id": "11956-3062061795906801-S",
    "title": "SHD System-Haus-Dresden GmbH: Dualer Student (m/w/d) Wirtschaftsinformatik - Studienstart 2027",
    "company": "SHD System-Haus-Dresden GmbH",
    "city": "Dresden",
@@ -5060,23 +4954,23 @@
    "minijob": false,
    "homeoffice": true,
    "salary": null,
-   "start": "2026-11-24",
-   "published": "2026-11-09",
-   "updated": "2026-11-24T07:01:04.583",
+   "start": "2026-11-29",
+   "published": "2026-11-29",
+   "updated": "2026-11-29T07:02:13.566",
    "url": "https://www.empfehlungsbund.de/job/306206",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062061794178801-S",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062061795906801-S",
    "external": true,
    "source": {
     "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062061794178801-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzA2MjA2MTc5NDE3ODgwMS1T",
-    "reference": "11956-3062061794178801-S",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062061795906801-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzA2MjA2MTc5NTkwNjgwMS1T",
+    "reference": "11956-3062061795906801-S",
     "published_by": "Empfehlungsbund.de",
     "published_by_url": "https://www.Empfehlungsbund.de",
     "direct": false,
     "original_url": "https://www.empfehlungsbund.de/job/306206",
     "original_site": "empfehlungsbund.de",
-    "fetched_at": "2026-11-25T14:22:07+00:00"
+    "fetched_at": "2026-11-29T13:24:01+00:00"
    },
    "description": "### Deine Herausforderung\n  \n\nWenn du Spaß an IT hast und nach dem Abitur direkt ins Berufsleben starten möchtest, bist du bei uns genau richtig. Zusammen mit der Dualen Hochschule Sachsen bieten wir dir die ideale Kombination aus Theorie und Praxis.\n\nIn deinen Praxisphasen arbeitest du bei uns an echten IT-Projekten mit und sammelst dabei wertvolle Erfahrungen, die dir einen starken Einstieg in die Arbeitswelt ermöglichen.\n\nAb dem suchen wir motivierte Studierende für den dualen Studiengang **Wirtschaftsinformatik** an unserem Standort Dresden. Bei uns kannst du dein Wissen direkt anwenden, Neues ausprobieren und Schritt für Schritt in spannende Aufgaben hineinwachsen.\n\n  \n\nAngenehme und professionelle Arbeitsumgebung mit sehr guter Verkehrsanbindung\n\n  \n\nEigenes Pearson VUE Testcenter und umfangreiche Weiterbildungsangebote\n\n  \n\nIndividuelles Karriereentwicklungsmodell\n\n  \n\nÜberdurchschnittliche Vergütung anhand Kienbaum-Gehaltsvergleich\n\n  \n\nKeine Always-On Mentalität\n\n  \n\nInnovative Kundenprojekte auf technologischem High-End-Level\n\n  \n\nBezuschusste betriebliche Altersvorsorge\n\n  \n\nTop Infrastruktur am Arbeitsplatz\n\n  \n\nHauseigenes Test-Lab zur Erprobung eigener IT-Ideen\n\n  \n\nModerne Dienstwagenflotte mit großer Markenauswahl\n\n  \n\nKostenfreie Parkplätze\n\n  \n\nEigene Ladesäule für E-Autos\n\n  \n\n100 Euro Kindergartenzuschuss\n\n  \n\nTeamorientierte & eigenverantwortliche Arbeitsatmosphäre\n\n  \n\nOnBoarding-Programm und Mentoring beim Arbeitseinstieg\n\n  \n\nAAA - diesen Datensatz einbinden\n\n  \n\nKaffee- und Wasser-Flatrate\n\n  \n\nObst- und Gemüsekörbe\n\n  \n\nTeamevents und Firmenfeste\n\n  \n\nRegelung für K.O.-Tage\n\n  \n\nMitarbeiterrabatte über die Compass Gruppe\n\n  \n\nMitarbeiter werben Mitarbeiter Prämie bis zu 2.000 Euro\n\n  \n\nMassagen und bewegte Pause im Haus\n\n  \n\nWorkshops zu Ernährung, Bewegung und Sport\n\n  \n\nFirmenläufe und sportliche Aktivitäten\n\n  \n\nJobrad\n\n  \n\n### Wir bieten dir\n  \n\n**Ein modernes und angenehmes Arbeitsumfeld:**\n\n- Du arbeitest in einem Umfeld mit flachen Hierarchien, in dem offene Kommunikation und Zusammenarbeit selbstverständlich sind.\n\n**Persönliche Betreuung während deiner Praxisphasen:**\n\n- Wir unterstützen dich bei deinen Praxisaufgaben und Belegarbeiten, damit du sicher und gut begleitet durch deine Studienzeit kommst.\n\n**Ein erfahrenes Team, das dich stärkt:**\n\n- Unsere Kolleginnen und Kollegen helfen dir dabei, sowohl fachlich als auch persönlich zu wachsen und deine Fähigkeiten weiterzuentwickeln.\n\n**Abwechslungsreiche Aufgaben aus der echten Arbeitswelt:**\n\n- Bei uns arbeitest du an Projekten, die im Umfeld namhafter Konzerne und Unternehmen stattfinden und bekommst so spannende Einblicke.\n\n**Verantwortung von Anfang an:**\n\n- Du erhältst eigene Aufgaben, die du selbstständig bearbeiten kannst – natürlich mit Unterstützung, wenn du sie brauchst.\n\n**Gute Übernahmechancen:**\n\n- Wenn du dein duales Studium erfolgreich abschließt, hast du bei uns eine langfristige Perspektive.\n  \n\nviele Extras\n\n  \n\nVergütung von Dualstudierenden \\> 1.000 Euro\n\n  \n\nLeistungsprämie für Dualstudierende bei sehr guten Studienleistungen\n\n  \n\nWertschätzendes Miteinander mit flachen Hierarchien und Duz-Kultur\n\n  \n\nweitere Benefits\n\n  \n\n... noch mehr Benefits entdecken\n\n  \n\n30 Tage Urlaub\n\n  \n\nMobiles Arbeiten und flexible Arbeitszeiten\n\n  \n\n### Dein Profil\n  \n\n**Deine Ausbildung:**\n\n- Sehr gute allgemeine bzw. fachgebundene Hochschulreife\n\n**Deine Erfahrung:** &nbsp;\n\n- Idealerweise erste Erfahrungen im Bereich IT, z.B. durch Praktika\n\n**Deine Kenntnisse und Softskills:**\n\n- Ausgeprägte IT- und Technik-Affinität\n- Sicherer Umgang mit den gängigen MS Office-Anwendungen\n- Gute Englischkenntnisse in Wort und Schrift\n- Schnelle Auffassungsgabe\n- Systematische und sorgfältige Arbeitsweise\n- Verlässlichkeit und hohes Verantwortungsbewusstsein\n- Engagement und Teamfähigkeit\n  \n  \n  \nSchlagworte: Student, Dresden, Wirtschaftsinformatik, Infrastruktur, Duales Studium, Consulting, Softwaretest, Test, test, software-test, Softwaretester, Vue, Testautomatisierung, Software-tester, software-tester, Vue.js, Empfehlungsbund  \nQuelle/Bewerbung via: [https://www.empfehlungsbund.de/jobs/306206/dualer-student-m-strich-w-strich-d-wirtschaftsinformatik-studienstart-2027](https://www.empfehlungsbund.de/jobs/306206/dualer-student-m-strich-w-strich-d-wirtschaftsinformatik-studienstart-2027#apply_form)  \n\n#### Kurzinfo zum Unternehmen\n\n**Kleine Dinge machen den Unterschied - auch im Job.**\n\nWir lieben, was wir tun und sind hoch motiviert. Mit unserer Begeisterung für Technik und neueste Technologien entwickeln wir unsere Expertise und Persönlichkeit im Team stetig weiter. SHD steht dabei für Stabilität und Beständigkeit, gleichzeitig aber auch für innovative Projekte am Puls der Zeit.\n\nDoch oft sind es die kleinen Dinge, die das gemeinsame Arbeiten bei SHD zu etwas Besonderem machen&nbsp;– sei es bei Projekten, Events oder einfach im Alltag.\n\n**Werde Teil unseres Team und finde DEINEN kleinen Unterschied bei SHD!**\n\nDas SHD System-Haus-Dresden GmbH wurde 1990 in Dresden gegründet und wird auch heute noch von den Gründungsgesellschaftern geführt. Wir verstehen uns als herstellerunabhängiges Systemhaus, das sich auf IT-Dienstleistungen fokussiert hat. In den vergangenen über 35 Jahren hat sich SHD zu einem leistungsfähigen, technologisch führenden IT-Dienstleister entwickelt und verfügt aktuell über 6 Standorte in Deutschland.\n\nSHD bietet für über 500 Kunden IT-Lösungen wie Basis-Infrastruktur, Collaboration, Storage, Security, System-Monitoring, Netzwerk-Dokumentation, Business Process Management, eCommerce und Portal-Systeme an. Wir beraten den Marktanforderungen entsprechend, entwickeln Lösungskonzepte und setzen diese betreuend um. Dabei übernimmt SHD die komplette Verantwortung für die IT-Strukturen der Kunden.\n\n",
    "is_student_job": false,
@@ -5088,7 +4982,7 @@
     "student": 0.0
    },
    "fit": 15,
-   "first_seen": "2026-11-09T12:52:55+00:00",
+   "first_seen": "2026-11-29T13:24:01+00:00",
    "initial": false
   },
   {
@@ -5251,7 +5145,7 @@
    "initial": false
   },
   {
-   "id": "11956-3062021794178801-S",
+   "id": "11956-3062021795906801-S",
    "title": "SHD System-Haus-Dresden GmbH: Dualer Student (m/w/d) Informationstechnik - Studienstart 2027",
    "company": "SHD System-Haus-Dresden GmbH",
    "city": "Dresden",
@@ -5272,23 +5166,23 @@
    "minijob": false,
    "homeoffice": true,
    "salary": null,
-   "start": "2026-11-24",
-   "published": "2026-11-09",
-   "updated": "2026-11-24T07:01:01.291",
+   "start": "2026-11-29",
+   "published": "2026-11-29",
+   "updated": "2026-11-29T07:02:11.677",
    "url": "https://www.empfehlungsbund.de/job/306202",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062021794178801-S",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062021795906801-S",
    "external": true,
    "source": {
     "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062021794178801-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzA2MjAyMTc5NDE3ODgwMS1T",
-    "reference": "11956-3062021794178801-S",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3062021795906801-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzA2MjAyMTc5NTkwNjgwMS1T",
+    "reference": "11956-3062021795906801-S",
     "published_by": "Empfehlungsbund.de",
     "published_by_url": "https://www.Empfehlungsbund.de",
     "direct": false,
     "original_url": "https://www.empfehlungsbund.de/job/306202",
     "original_site": "empfehlungsbund.de",
-    "fetched_at": "2026-11-25T14:22:07+00:00"
+    "fetched_at": "2026-11-29T13:24:01+00:00"
    },
    "description": "### Deine Herausforderung\n  \n\nWenn du Spaß an IT hast und nach dem Abitur direkt ins Berufsleben starten möchtest, bist du bei uns genau richtig. Zusammen mit der Dualen Hochschule Sachsen bieten wir dir die ideale Kombination aus Theorie und Praxis.\n\nIn deinen Praxisphasen arbeitest du bei uns an echten IT-Projekten mit und sammelst dabei wertvolle Erfahrungen, die dir einen starken Einstieg in die Arbeitswelt ermöglichen.\n\nAb dem suchen wir motivierte Studierende für den dualen Studiengang **Informationstechnik** an unserem Standort Dresden. Bei uns kannst du dein Wissen direkt anwenden, Neues ausprobieren und Schritt für Schritt in spannende Aufgaben hineinwachsen.\n\n  \n\nAngenehme und professionelle Arbeitsumgebung mit sehr guter Verkehrsanbindung\n\n  \n\nEigenes Pearson VUE Testcenter und umfangreiche Weiterbildungsangebote\n\n  \n\nIndividuelles Karriereentwicklungsmodell\n\n  \n\nÜberdurchschnittliche Vergütung anhand Kienbaum-Gehaltsvergleich\n\n  \n\nKeine Always-On Mentalität\n\n  \n\nInnovative Kundenprojekte auf technologischem High-End-Level\n\n  \n\nBezuschusste betriebliche Altersvorsorge\n\n  \n\nTop Infrastruktur am Arbeitsplatz\n\n  \n\nHauseigenes Test-Lab zur Erprobung eigener IT-Ideen\n\n  \n\nModerne Dienstwagenflotte mit großer Markenauswahl\n\n  \n\nKostenfreie Parkplätze\n\n  \n\nEigene Ladesäule für E-Autos\n\n  \n\n100 Euro Kindergartenzuschuss\n\n  \n\nTeamorientierte & eigenverantwortliche Arbeitsatmosphäre\n\n  \n\nOnBoarding-Programm und Mentoring beim Arbeitseinstieg\n\n  \n\nAAA - diesen Datensatz einbinden\n\n  \n\nKaffee- und Wasser-Flatrate\n\n  \n\nObst- und Gemüsekörbe\n\n  \n\nTeamevents und Firmenfeste\n\n  \n\nRegelung für K.O.-Tage\n\n  \n\nMitarbeiterrabatte über die Compass Gruppe\n\n  \n\nMitarbeiter werben Mitarbeiter Prämie bis zu 2.000 Euro\n\n  \n\nMassagen und bewegte Pause im Haus\n\n  \n\nWorkshops zu Ernährung, Bewegung und Sport\n\n  \n\nFirmenläufe und sportliche Aktivitäten\n\n  \n\nJobrad\n\n  \n\n### Wir bieten dir\n  \n\n**Ein modernes und angenehmes Arbeitsumfeld:**\n\n- Du arbeitest in einem Umfeld mit flachen Hierarchien, in dem offene Kommunikation und Zusammenarbeit selbstverständlich sind.\n\n**Persönliche Betreuung während deiner Praxisphasen:**\n\n- Wir unterstützen dich bei deinen Praxisaufgaben und Belegarbeiten, damit du sicher und gut begleitet durch deine Studienzeit kommst.\n\n**Ein erfahrenes Team, das dich stärkt:**\n\n- Unsere Kolleginnen und Kollegen helfen dir dabei, sowohl fachlich als auch persönlich zu wachsen und deine Fähigkeiten weiterzuentwickeln.\n\n**Abwechslungsreiche Aufgaben aus der echten Arbeitswelt:**\n\n- Bei uns arbeitest du an Projekten, die im Umfeld namhafter Konzerne und Unternehmen stattfinden und bekommst so spannende Einblicke.\n\n**Verantwortung von Anfang an:**\n\n- Du erhältst eigene Aufgaben, die du selbstständig bearbeiten kannst – natürlich mit Unterstützung, wenn du sie brauchst.\n\n**Gute Übernahmechancen:**\n\n- Wenn du dein duales Studium erfolgreich abschließt, hast du bei uns eine langfristige Perspektive.\n  \n\nviele Extras\n\n  \n\nVergütung von Dualstudierenden \\> 1.000 Euro\n\n  \n\nLeistungsprämie für Dualstudierende bei sehr guten Studienleistungen\n\n  \n\nWertschätzendes Miteinander mit flachen Hierarchien und Duz-Kultur\n\n  \n\nweitere Benefits\n\n  \n\n... noch mehr Benefits entdecken\n\n  \n\n30 Tage Urlaub\n\n  \n\nMobiles Arbeiten und flexible Arbeitszeiten\n\n  \n\n### Dein Profil\n  \n\n**Deine Ausbildung:**\n\n- Sehr gute allgemeine bzw. fachgebundene Hochschulreife\n\n**Deine Erfahrung:** &nbsp;\n\n- Idealerweise erste Erfahrungen im Bereich IT, z.B. durch Praktika\n\n**Deine Kenntnisse und Softskills:**\n\n- Ausgeprägte IT- und Technik-Affinität\n- Sicherer Umgang mit den gängigen MS Office-Anwendungen\n- Gute Englischkenntnisse in Wort und Schrift\n- Schnelle Auffassungsgabe\n- Systematische und sorgfältige Arbeitsweise\n- Verlässlichkeit und hohes Verantwortungsbewusstsein\n- Engagement und Teamfähigkeit\n  \n  \n  \nSchlagworte: Student, Dresden, Informationstechnik, Infrastruktur, Duales Studium, Softwaretest, Test, test, software-test, Softwaretester, Vue, Testautomatisierung, Software-tester, software-tester, Vue.js, Empfehlungsbund  \nQuelle/Bewerbung via: [https://www.empfehlungsbund.de/jobs/306202/dualer-student-m-strich-w-strich-d-informationstechnik-studienstart-2027](https://www.empfehlungsbund.de/jobs/306202/dualer-student-m-strich-w-strich-d-informationstechnik-studienstart-2027#apply_form)  \n\n#### Kurzinfo zum Unternehmen\n\n**Kleine Dinge machen den Unterschied - auch im Job.**\n\nWir lieben, was wir tun und sind hoch motiviert. Mit unserer Begeisterung für Technik und neueste Technologien entwickeln wir unsere Expertise und Persönlichkeit im Team stetig weiter. SHD steht dabei für Stabilität und Beständigkeit, gleichzeitig aber auch für innovative Projekte am Puls der Zeit.\n\nDoch oft sind es die kleinen Dinge, die das gemeinsame Arbeiten bei SHD zu etwas Besonderem machen&nbsp;– sei es bei Projekten, Events oder einfach im Alltag.\n\n**Werde Teil unseres Team und finde DEINEN kleinen Unterschied bei SHD!**\n\nDas SHD System-Haus-Dresden GmbH wurde 1990 in Dresden gegründet und wird auch heute noch von den Gründungsgesellschaftern geführt. Wir verstehen uns als herstellerunabhängiges Systemhaus, das sich auf IT-Dienstleistungen fokussiert hat. In den vergangenen über 35 Jahren hat sich SHD zu einem leistungsfähigen, technologisch führenden IT-Dienstleister entwickelt und verfügt aktuell über 6 Standorte in Deutschland.\n\nSHD bietet für über 500 Kunden IT-Lösungen wie Basis-Infrastruktur, Collaboration, Storage, Security, System-Monitoring, Netzwerk-Dokumentation, Business Process Management, eCommerce und Portal-Systeme an. Wir beraten den Marktanforderungen entsprechend, entwickeln Lösungskonzepte und setzen diese betreuend um. Dabei übernimmt SHD die komplette Verantwortung für die IT-Strukturen der Kunden.\n\n",
    "is_student_job": false,
@@ -5300,7 +5194,7 @@
     "student": 0.0
    },
    "fit": 10,
-   "first_seen": "2026-11-09T12:52:55+00:00",
+   "first_seen": "2026-11-29T13:24:01+00:00",
    "initial": false
   },
   {
@@ -5675,5 +5569,5 @@
    "initial": true
   }
  ],
- "took_s": 4.2
+ "took_s": 5.2
 }
