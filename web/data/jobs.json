@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T08:56:45+00:00",
+ "updated_at": "2026-12-04T19:03:42+00:00",
  "radius": 40,
  "count": 102,
  "jobs": [
@@ -64,8 +64,8 @@
    "district": "",
    "plz": "01454",
    "street": "Robert-Bosch-Str. 10",
-   "lat": 51.104277,
-   "lon": 13.9023,
+   "lat": 51.104280013001,
+   "lon": 13.902298703,
    "distance_km": 10,
    "profession": "Vertriebsingenieur/in",
    "type": "ARBEIT",
@@ -78,9 +78,9 @@
    "minijob": false,
    "homeoffice": false,
    "salary": null,
-   "start": "2026-11-14",
+   "start": "2026-12-05",
    "published": "2026-11-13",
-   "updated": "2026-11-13T10:32:22.759",
+   "updated": "2026-12-04T10:31:11.988",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19006-k61127.1472-S",
    "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19006-k61127.1472-S",
    "external": false,
@@ -94,7 +94,7 @@
     "direct": false,
     "original_url": null,
     "original_site": "arbeitsagentur.de",
-    "fetched_at": "2026-11-13T12:12:35+00:00"
+    "fetched_at": "2026-12-04T19:03:42+00:00"
    },
    "description": "\n\n# Praktikant/Werkstudent Digitalisierung von Vertriebsprozessen mit Office 365 (m/w/d) in Radeberg \n\nDie PRETTL Electronics Gruppe mit Hauptsitz in Radeberg ist einer der führenden deutschen Systemanbieter für Electronics Manufacturing Services (EMS). Als Fullservice-Partner reicht unser Leistungsspektrum von professionellen Lösungen für Entwicklung, Prototyping, Produktion, Logistik und After-Sales-Service bis über innovative Prozesse für Industrialisierung, Obsoleszenzmanagement und ReDesign. Zahlreiche Zertifizierungen garantieren einen qualitativ hochwertigen Support mit dem Fokus auf Energietechnik, Komponenten für Ladeinfrastruktur, Medizintechnik und Industrie. Das Unternehmen betreibt sechs Fertigungsstandorte in fünf Ländern. Die PRETTL Electronics gehört zur PRETTL Group – einem familiengeführten Unternehmen in dritter Generation.\n\n# Dein zukünftiges Aufgabengebiet als Praktikant/Werkstudent (m/w/d) Digitalisierung von Vertriebsprozessen mit Office 365\n\n- Unterstützung bei der Digitalisierung und Automatisierung von Vertriebsprozessen\n- Mitarbeit bei der Bearbeitung von Kundenanfragen und der Lead-Steuerung\n- Aufbau und Pflege von SharePoint-Seiten, Microsoft Lists und Planner-Boards zur strukturierten Aufgabenverfolgung\n- Erstellung von Workflows zur Prozessoptimierung mit Power Automate\n- Dokumentation und Visualisierung von Vertriebsprozessen\n- Unterstützung bei der Einführung digitaler Tools im Vertriebsteam\n\n# Dein Profil\n\n- Laufendes Studium im Bereich Betriebswirtschaft, Wirtschaftsingenieurwesen, Wirtschaftsinformatik oder vergleichbar\n- Interesse an digitalen Tools und modernen Arbeitsmethoden\n- Erste Erfahrungen mit Microsoft 365 (insb. SharePoint, Planner, Lists, Teams) von Vorteil\n- Selbstständige, strukturierte Arbeitsweise und Teamfähigkeit\n- Kommunikationsstärke in Deutsch (mind. B2)\n\n# Wir bieten Dir\n\n- Einblick in die digitale Transformation eines mittelständischen Industrieunternehmens\n- Eigenverantwortliches Arbeiten mit Raum für Ideen\n- Flexible Arbeitszeiten und Möglichkeit zum mobilen Arbeiten\n- Persönliche Betreuung und Entwicklungsmöglichkeiten\n- Zuschüsse für Kantine, E-Bike-Leasing und betriebliche Altersvorsorge\n\n# So geht es weiter\n\nBewirb Dich bitte direkt online indem Du auf den Jetzt-auf-diese Stelle-bewerben-Button klickst.\n\nNutze bei Fragen vorab die Kontaktdaten Deines Ansprechpartners.\n\nWir freuen uns auf deine Bewerbung.\n\nWir melden uns in der Regel innerhalb von 5 Werktagen bei dir. Unser Bewerbungsprozess umfasst ein erstes Kennenlernen in einem persönlichen Kennenlernen vor Ort.\n\n## Klingt das gut?\nDann bewirb Dich jetzt als Praktikant/Werkstudent Digitalisierung von Vertriebsprozessen mit Office 365 (m/w/d) in Radeberg.\nKlicken direkt unten auf den Button.\nWir freuen uns auf Dich!",
    "is_student_job": true,
@@ -1827,9 +1827,9 @@
    "minijob": false,
    "homeoffice": false,
    "salary": null,
-   "start": "2026-11-26",
+   "start": "2026-12-04",
    "published": "2026-11-24",
-   "updated": "2026-11-26T07:02:26.326",
+   "updated": "2026-12-04T12:32:35.330",
    "url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Gebaeudeautomation-Msr-Technik-D-1319814?cp=BA",
    "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2384628-S",
    "external": true,
@@ -1843,7 +1843,7 @@
     "direct": false,
     "original_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Gebaeudeautomation-Msr-Technik-D-1319814?cp=BA",
     "original_site": "finest-jobs.com",
-    "fetched_at": "2026-11-26T13:53:48+00:00"
+    "fetched_at": "2026-12-04T19:03:42+00:00"
    },
    "description": "SOCOTEC Deutschland steht für die einzigartige Bündelung von Expertenwissen im gesamten Lebenszyklus von Infrastruktur, Bauwerken und Umwelt. Der Unternehmensverbund zeichnet sich durch eine ganzheitliche Betrachtung aus und setzt dabei auf höchste Qualitätsstandards und ökologische Verantwortung. Mit Hauptsitz in Hamburg, bundesweit 38 Standorten und zwei weiteren in Österreich, bietet SOCOTEC Deutschland ein umfassendes Leistungsspektrum - von der Nutzbarmachung von Böden, über die Nutzung dieser Flächen in Form von Gebäuden, Immobilien, Infrastruktur- und Umweltprojekten bis hin zur zukünftigen Schaffung und Bewahrung lebenswerter Räume für die Gesellschaft.   SOCOTEC Building Solutions   SOCOTEC Building Solutions entwickelt als ganzheitlich arbeitende Planungs- und Beratungsgesellschaft nachhaltige und wirtschaftliche Lösungen für zukunftsorientierte Bauaufgaben. Ziel ist es, den Wert für den Kunden von der Projekt­entwicklung bis zum Immobilienbetrieb zu optimieren. Mit einem Team von über 280 Mitarbeitenden, darunter Ingenieure, Architekten, FM-Consultants und Immobilienökonomen, verstehen wir uns als ein Gesamtdienstleister im Hochbau.   Zur Verstärkung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt Unterstützung: Werkstudent Gebäudeautomation / MSR-Technik (m/w/d) Deine Aufgaben: Unterstützung bei der Beratung unserer Kunden hinsichtlich der Effizienz in Planung, Ausführung und Betrieb Mitwirkung bei der Entwicklung innovativer, kundenorientierter Technikkonzepte in komplexen Projekten Unterstützung bei der Steuerung und Kontrolle fachtechnischer Vertragsinhalte sowie von Kosten, Terminen und Qualitäten im Rahmen der Objektüberwachung Dein Profil: laufendes Studium im Bereich Gebäudeautomation, Automatisierungstechnik, Gebäudetechnik o.ä. erste Kenntnisse in der Erstellung von softwaregestützten Berechnungen und Dimensionierungen technischer Anlagen sowie in der zeichnerischen Projektbearbeitung mittels CAD zielorientierte und strukturierte Arbeitsweise sehr gut ausgeprägte Kommunikations- und Teamfähigkeit sicherer Umgang mit MS Office (Word/Excel/PowerPoint) fließende Deutschkenntnisse sind zwingend erforderlich, Englischkenntnisse sind wünschenswert Unser Angebot: vielseitige und spannende Projekte Benefits wie ergonomische Arbeitsplätze und Firmenfitness attraktive Vergütung Zugang zu OpenUp - unserem Partner für mentale Gesundheit mit professioneller psychologischer Unterstützung und weiteren Angeboten für dein Wohlbefinden Teamevents  eine umfassende Einarbeitung, Feedbackgespräche und selbstständiges Arbeiten berufliche Weiterentwicklung und eine langfristige Perspektive in einem wachsenden Unternehmen persönliche und fachliche Weiterentwicklung eine angenehme Arbeitsatmosphäre Bei Fragen steht Dir Frau Corinna Maibohm unter karriere@socotec.de zur Verfügung.",
    "is_student_job": true,
@@ -3417,9 +3417,9 @@
    "minijob": false,
    "homeoffice": false,
    "salary": null,
-   "start": "2026-11-26",
+   "start": "2026-12-04",
    "published": "2026-11-17",
-   "updated": "2026-11-26T07:02:25.849",
+   "updated": "2026-12-04T12:32:34.240",
    "url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Technische-Ausruestung-Elektro-Energie-1318055?cp=BA",
    "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2379523-S",
    "external": true,
@@ -3433,7 +3433,7 @@
     "direct": false,
     "original_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Technische-Ausruestung-Elektro-Energie-1318055?cp=BA",
     "original_site": "finest-jobs.com",
-    "fetched_at": "2026-11-26T13:53:48+00:00"
+    "fetched_at": "2026-12-04T19:03:42+00:00"
    },
    "description": "SOCOTEC Deutschland steht für die einzigartige Bündelung von Expertenwissen im gesamten Lebenszyklus von Infrastruktur, Bauwerken und Umwelt. Der Unternehmensverbund zeichnet sich durch eine ganzheitliche Betrachtung aus und setzt dabei auf höchste Qualitätsstandards und ökologische Verantwortung. Mit Hauptsitz in Hamburg, bundesweit 38 Standorten und zwei weiteren in Österreich, bietet SOCOTEC Deutschland ein umfassendes Leistungsspektrum - von der Nutzbarmachung von Böden, über die Nutzung dieser Flächen in Form von Gebäuden, Immobilien, Infrastruktur- und Umweltprojekten bis hin zur zukünftigen Schaffung und Bewahrung lebenswerter Räume für die Gesellschaft.   SOCOTEC Building Solutions   SOCOTEC Building Solutions entwickelt als ganzheitlich arbeitende Planungs- und Beratungsgesellschaft nachhaltige und wirtschaftliche Lösungen für zukunftsorientierte Bauaufgaben. Ziel ist es, den Wert für den Kunden von der Projekt­entwicklung bis zum Immobilienbetrieb zu optimieren. Mit einem Team von über 280 Mitarbeitenden, darunter Ingenieure, Architekten, FM-Consultants und Immobilienökonomen, verstehen wir uns als ein Gesamtdienstleister im Hochbau.   Zur Verstärkung unseres Teams suchen wir zum nächstmöglichen Zeitpunkt Unterstützung: Werkstudent Technische Ausrüstung - Elektro-/Energietechnik (m/w/d) Deine Aufgaben: Unterstützung bei der Beratung unserer Kunden hinsichtlich der Effizienz in Planung, Ausführung und Betrieb Mitwirkung bei der Entwicklung innovativer, kundenorientierter Technikkonzepte in komplexen Projekten Unterstützung bei der Steuerung und Kontrolle fachtechnischer Vertragsinhalte sowie von Kosten, Terminen und Qualitäten im Rahmen der Objektüberwachung Dein Profil: laufendes Studium im Bereich Technische Ausrüstung, Elektrotechnik, Energietechnik o.ä. erste Kenntnisse in der Erstellung von softwaregestützten Berechnungen und Dimensionierungen technischer Anlagen sowie in der zeichnerischen Projektbearbeitung mittels CAD (z. B. Revit) zielorientierte und strukturierte Arbeitsweise sehr gut ausgeprägte Kommunikations- und Teamfähigkeit sicherer Umgang mit MS Office (Word/Excel/PowerPoint) fließende Deutschkenntnisse sind zwingend erforderlich, Englischkenntnisse sind wünschenswert Unser Angebot: vielseitige und spannende Projekte Benefits wie ergonomische Arbeitsplätze und Firmenfitness attraktive Vergütung Zugang zu OpenUp - unserem Partner für mentale Gesundheit mit professioneller psychologischer Unterstützung und weiteren Angeboten für dein Wohlbefinden Teamevents  eine umfassende Einarbeitung, Feedbackgespräche und selbstständiges Arbeiten berufliche Weiterentwicklung und eine langfristige Perspektive in einem wachsenden Unternehmen persönliche und fachliche Weiterentwicklung eine angenehme Arbeitsatmosphäre Bei Fragen steht Dir Frau Corinna Maibohm unter karriere@socotec.de zur Verfügung.",
    "is_student_job": true,
@@ -5410,5 +5410,5 @@
    "initial": true
   }
  ],
- "took_s": 4.7
+ "took_s": 3.6
 }
