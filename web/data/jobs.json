@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-07T15:21:01+00:00",
+ "updated_at": "2026-12-08T05:01:23+00:00",
  "radius": 40,
- "count": 106,
+ "count": 108,
  "jobs": [
   {
    "id": "10001-1003829445-S",
@@ -426,6 +426,59 @@
    "fit": 72,
    "first_seen": "2026-10-05T13:16:11+00:00",
    "initial": true
+  },
+  {
+   "id": "20478-2393543-S",
+   "title": "Werkstudent Schulungsmanagement / Human Resources (m/w/d)",
+   "company": "Deutsche Telekom MMS GmbH",
+   "city": "Dresden",
+   "district": "",
+   "plz": "01129",
+   "street": "Riesaer Str. 5",
+   "lat": 51.082666815,
+   "lon": 13.725786551,
+   "distance_km": 3,
+   "profession": "Leiter/in - Personal",
+   "type": "PRAKTIKUM_TRAINEE",
+   "hours_min": 15.0,
+   "hours_max": 19.0,
+   "hours_snippet": "Standort: Dresden Einstellungsart: Werkstudententätigkeit Wochenarbeitszeit: 15 bis 19 h/Woche Sprachkenntnisse: Deutsch und Englisch ### Das erwartet dich als Werkstudent (m/w/d) - Du unterstützt uns im Schulungs-, Teilnehmer\\- und Trainermanagement und hilfst bei der Vor\\- und Nachbereitung von Trainings und Workshops - Zudem unterstützt du uns bei der internen digitalen Weiterbildungsplattform ,,Lern-Management-System\" und übernimmst Recherchetätigkeiten - Auswertungen von Schulungsfeedbacks sowie die Gestaltung von Präsentationen gehören ebenfalls zu deinen Aufgaben - Du hast die Möglichkeit bei verschiedenen Personalentwicklungsprojekten mitzuwirken ### Das bringst du im Bereich Schulungsmanagement mit - Studium im Bereich Betriebswirtschaftslehre, Psychologie, Wirtschaftspädagogik, Wirtschaftspsychologie, Soziologie oder vergleichbare Studiengänge (Ersties sind willkommen!) - Gute MS Office-Kenntnisse (Excel, PowerPoint und Outlook) - Du stehst uns für min. 1 Jahr zur Verfügung, bist organisierst und hast eine eigenverantwortliche Arbeitsweise - Du hast Spaß an der Arbeit im Team und bist offen im Umgang mit Menschen Ein Plus, kein Muss - Erste Erfahrungen im Personalbereich ### Unsere Benefits für dich - **Arbeitszeitmodell** \\- flexible Arbeitszeit - **Teamgeist** \\- mit positiven Vibes gemeinsam zum Erfolg - **Lernenden Community** \\- Austausch, Vernetzung & Feiern mit Gleichgesinnten - **Corporate Benefits** \\- Mitarbeitervorteile bei diversen Onlineshops, Fitnessstudios, Eventtickets... - **,,Come as you are\"** \\- bei uns gibt es keinen Dresscode - **Mehr als Kaffeekochen** \\- Entscheidungsspielräume und Verantwortung - **Entspannte Atmosphäre** \\- Start-Up Feeling im Telekom-Konzern - **Abschlussarbeit** \\- mit uns als innovativen Praxispartner - **Netzwerken** \\- Knüpfe wertvolle Kontakte für deinen Berufseinstieg Für ein Praktikum ist eine monatliche Vergütung vorgesehen, die sich nach Art und Dauer des Praktikums sowie dem Studienniveau/-art richtet und aktuell zwischen 600 EUR und 2.289 EUR/Monat (brutto) liegt. Für Werkstudierende ist eine Vergütung von 14 EUR bis 18 EUR/Stunde (brutto) vorgesehen. Die konkrete Einordnung erfolgt auf Basis objektiver und geschlechtsneutraler Kriterien, insbesondere Studienart/-niveau, fachlicher Qualifikation und individueller Leistung. Bei uns zählt der Mensch. Wir setzen uns aktiv für Entgeltgleichheit ein und gestalten unsere Vergütungsstrukturen transparent und diskriminierungsfrei. Unabhängig von Geschlecht, ethnischer Herkunft, Religion, Alter, sexueller Identität oder Behinderung leben wir Vielfalt und lehnen jede Form von Diskriminierung ab. ### Bist du dabei? Dann bewirb dich und zeig uns, wer du bist! Du hast noch Fragen oder suchst nach fachspezifischen Informationen? Zögere nicht und kontaktiere mich. Tara Anneken Telefon/ WhatsApp: +49 351 \\- 2820 \\- 7555",
+   "hours_estimated": false,
+   "dual_study": false,
+   "full_time": false,
+   "minijob": false,
+   "homeoffice": false,
+   "salary": null,
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "updated": "2026-12-07T17:35:13.399",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20478-2393543-S",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20478-2393543-S",
+   "external": false,
+   "source": {
+    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20478-2393543-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MjA0NzgtMjM5MzU0My1T",
+    "reference": "20478-2393543-S",
+    "published_by": "Deutsche Telekom MMS GmbH",
+    "published_by_url": "https://www.telekom-mms.com",
+    "direct": false,
+    "original_url": null,
+    "original_site": "arbeitsagentur.de",
+    "fetched_at": "2026-12-08T05:01:23+00:00"
+   },
+   "description": "### Studentische Unterstützung im Bereich Personalentwicklung: Schulungsmanagement, Recherche & Auswertungen\n  \n\nJährlich mehr als 3.000 Kundenprojekte, 2.100 großartige Kolleg*innen, 10 attraktive Standorte \\- und mittendrin: Du. Mit der Telekom MMS gemeinsam für eine digitalisierte, zukunftsfähige und lebenswerte Welt. Dein Job. Für morgen. Und übermorgen.\n\nStandort: Dresden\nEinstellungsart: Werkstudententätigkeit\nWochenarbeitszeit: 15 bis 19 h/Woche\nSprachkenntnisse: Deutsch und Englisch \n\n \n### Das erwartet dich als Werkstudent (m/w/d)\n\n \n\n\n- Du unterstützt uns im Schulungs-, Teilnehmer\\- und Trainermanagement und hilfst bei der Vor\\- und Nachbereitung von Trainings und Workshops\n- Zudem unterstützt du uns bei der internen digitalen Weiterbildungsplattform ,,Lern-Management-System\" und übernimmst Recherchetätigkeiten\n- Auswertungen von Schulungsfeedbacks sowie die Gestaltung von Präsentationen gehören ebenfalls zu deinen Aufgaben\n- Du hast die Möglichkeit bei verschiedenen Personalentwicklungsprojekten mitzuwirken\n\n\n\n### Das bringst du im Bereich Schulungsmanagement mit\n\n \n\n\n- Studium im Bereich Betriebswirtschaftslehre, Psychologie, Wirtschaftspädagogik, Wirtschaftspsychologie, Soziologie oder vergleichbare Studiengänge (Ersties sind willkommen!)\n- Gute MS Office-Kenntnisse (Excel, PowerPoint und Outlook)\n- Du stehst uns für min. 1 Jahr zur Verfügung, bist organisierst und hast eine eigenverantwortliche Arbeitsweise\n- Du hast Spaß an der Arbeit im Team und bist offen im Umgang mit Menschen\n\n  \n\nEin Plus, kein Muss \n\n\n- Erste Erfahrungen im Personalbereich \n\n\n\n\n\n### Unsere Benefits für dich\n\n \n\n\n- **Arbeitszeitmodell** \\- flexible Arbeitszeit\n- **Teamgeist** \\- mit positiven Vibes gemeinsam zum Erfolg\n- **Lernenden Community** \\- Austausch, Vernetzung & Feiern mit Gleichgesinnten\n- **Corporate Benefits** \\- Mitarbeitervorteile bei diversen Onlineshops, Fitnessstudios, Eventtickets...\n- **,,Come as you are\"** \\- bei uns gibt es keinen Dresscode\n- **Mehr als Kaffeekochen** \\- Entscheidungsspielräume und Verantwortung\n- **Entspannte Atmosphäre** \\- Start-Up Feeling im Telekom-Konzern\n- **Abschlussarbeit** \\- mit uns als innovativen Praxispartner\n- **Netzwerken** \\- Knüpfe wertvolle Kontakte für deinen Berufseinstieg\n\n  \n\nFür ein Praktikum ist eine monatliche Vergütung vorgesehen, die sich nach Art und Dauer des Praktikums sowie dem Studienniveau/-art richtet und aktuell zwischen 600 EUR und 2.289 EUR/Monat (brutto) liegt. Für Werkstudierende ist eine Vergütung von 14 EUR bis 18 EUR/Stunde (brutto) vorgesehen. Die konkrete Einordnung erfolgt auf Basis objektiver und geschlechtsneutraler Kriterien, insbesondere Studienart/-niveau, fachlicher Qualifikation und individueller Leistung. \n\nBei uns zählt der Mensch. Wir setzen uns aktiv für Entgeltgleichheit ein und gestalten unsere Vergütungsstrukturen transparent und diskriminierungsfrei. Unabhängig von Geschlecht, ethnischer Herkunft, Religion, Alter, sexueller Identität oder Behinderung leben wir Vielfalt und lehnen jede Form von Diskriminierung ab. \n\n \n### Bist du dabei?\n  \n\nDann bewirb dich und zeig uns, wer du bist! \n\nDu hast noch Fragen oder suchst nach fachspezifischen Informationen? Zögere nicht und kontaktiere mich. \n\nTara Anneken\nTelefon/ WhatsApp: +49 351 \\- 2820 \\- 7555",
+   "is_student_job": true,
+   "category": "HR & People",
+   "emoji": "👥",
+   "scores": {
+    "econ": 0.52,
+    "hours": 1.0,
+    "student": 1.0
+   },
+   "fit": 71,
+   "first_seen": "2026-12-08T05:01:23+00:00",
+   "initial": false
   },
   {
    "id": "12811-2314274-S",
@@ -995,7 +1048,7 @@
     "direct": false,
     "original_url": "https://www.empfehlungsbund.de/job/310083",
     "original_site": "empfehlungsbund.de",
-    "fetched_at": "2026-12-07T15:21:01+00:00"
+    "fetched_at": "2026-12-08T05:01:23+00:00"
    },
    "description": " **Über GF**\n\nGlobalFoundries (GF) ist ein führender Hersteller essenzieller Halbleiter, die den Einsatz von KI in großem Maßstab ermöglichen, von der Cloud bis in die physische Welt. Wir arbeiten eng mit unseren Kunden zusammen, um differenzierte, energieeffiziente und leistungsstarke Lösungen für wachstumsstarke Märkte zu entwickeln. An unseren Standorten in den USA, Europa und Asien lösen unsere Teams komplexe Herausforderungen und gestalten damit die Zukunft der Technologie. GF bietet die Chance, etwas zu bewirken, mit erstklassigen Talenten zusammenzuarbeiten und einen Beitrag zu einer sichereren und nachhaltigeren Zukunft zu leisten.\n\n  \n\n**Über den Bereich**\n\nUnser Corporate Communications Team in Dresden verantwortet die interne und externe Kommunikation des Standortes und unterstützt darüber hinaus die Kommunikation für weitere GlobalFoundries-Standorte und Aktivitäten in der EMEA-Region. Wir entwickeln und realisieren zielgruppengerechte Kommunikationsmaßnahmen für Mitarbeitende, Medien und weitere Stakeholder und bereiten Unternehmensthemen redaktionell und visuell für unterschiedliche Kanäle auf.\n\nDabei arbeiten wir eng mit verschiedenen Fachbereichen sowie mit regionalen und globalen Communications-Teams zusammen.\n\n  \n\n**Stellenprofil**\n\n- Erstellung crossmedialer Inhalte in Form von Text, Bild und Video für die interne und externe Unternehmenskommunikation\n\n- Unterstützung bei der Erstellung und Gestaltung von Social-Media-Beiträgen für Instagram, Facebook und LinkedIn\n- Grafische und audiovisuelle Arbeiten, insbesondere Bildbearbeitung sowie Videoerstellung und -bearbeitung\n- Unterstützung bei der Vorbereitung und Durchführung interner und externer Veranstaltungen\n- Mitarbeit bei der Implementierung eines KPI-Monitorings\n- Unterstützung im operativen Tagesgeschäft sowie bei organisatorischen Themen\n  \n\n**Qualifikationen**\n\n- Eingeschriebene_r Student_in der Kommunikationswissenschaften, Public Relations, Wirtschafts- oder Politikwissenschaften oder eines vergleichbaren Studiengangs\n- Erste Erfahrungen im Bereich PR oder Kommunikation auf Unternehmens- oder Agenturseite bzw. im journalistischen oder redaktionellen Umfeld\n- Sehr gutes Sprachgefühl und Freude am Schreiben sowie an der verständlichen Aufbereitung komplexer Themen\n- Hohe Einsatzbereitschaft, Selbstständigkeit und Organisationsfähigkeit sowie ausgeprägte kommunikative Kompetenz\n- Kreativität und ein gutes Gespür für visuelle Kommunikation und Storytelling\n- Gute Kenntnisse im Umgang mit Microsoft Office\n- Hohe Affinität zu digitalen Medien und Social Media\n- Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift (mindestens C1) \n  \n\n**Zeitraum**\n\n- Einsatz ab **1. Februar 2027**\n- Für mindestens **1 Jahr**\n\n- Bis zu 20 Stunden pro Woche während des Semesters\n- Bis zu 40 Stunden pro Woche in den Semesterferien möglich\n  \n\n**Bei uns erwartet dich**\n\n- Mitarbeit in einem offenen und dynamischen Team\n- Vertrauensgleitzeit sowie die Möglichkeit zum Homeoffice\n- Nutzung von Weiterbildungsangeboten\n- Attraktive Vergütung\n- Betriebsinterne Kantine und Fitnessstudio\n- Weitere attraktive Benefits wie Gesundheitsangebote und verschiedene Mitarbeiterrabatte\n  \n\nBitte füge deiner Bewerbung eine aktuelle Immatrikulationsbescheinigung bei.\n\n**Vielfalt ist Teil unserer Unternehmens-DNA.** Deshalb möchten wir insbesondere auch Frauen ermutigen, sich bei uns zu bewerben. Chancengleichheit und Inklusion sind für uns wichtige Werte. Daher begrüßen wir ausdrücklich Bewerbungen von Menschen mit Behinderung.\n\nInformation about our benefits you can find here: hier\n\n  \n  \nSchlagworte: CHIP, Empfehlungsbund  \nQuelle/Bewerbung via: [https://www.empfehlungsbund.de/jobs/310083/werkstudent-stern-in-im-bereich-corporate-communications](https://www.empfehlungsbund.de/jobs/310083/werkstudent-stern-in-im-bereich-corporate-communications#apply_form)  \n\n#### Kurzinfo zum Unternehmen\n\n**Über GF**\n\nGlobalFoundries (GF) ist ein führender Hersteller von Halbleitern, auf die sich die Welt zum Leben, Arbeiten und Vernetzen verlässt. Wir sind innovativ und arbeiten mit unseren Kunden zusammen, um energieeffizientere und leistungsfähigere Produkte für die Automobilindustrie, intelligente mobile Geräte, das Internet der Dinge (IoT), Kommunikationsinfrastrukturen und andere wachstumsstarke Märkte zu entwickeln.\n\nMit unserem globalen Produktionsnetzwerk, das sich über die USA, Europa und Asien erstreckt, sind wir eine vertrauenswürdige und zuverlässige Quelle für Kunden in aller Welt. Jeden Tag liefert unser talentiertes und vielfältiges Team Ergebnisse mit einem unnachgiebigen Fokus auf Sicherheit, Langlebigkeit und Nachhaltigkeit. GF beschäftigt weltweit rund 13.000 Mitarbeitende, davon 3.000 in Dresden. Weitere Informationen finden Sie unter www.gf.com.\n\n",
    "is_student_job": true,
@@ -1896,7 +1949,7 @@
     "direct": false,
     "original_url": null,
     "original_site": "arbeitsagentur.de",
-    "fetched_at": "2026-12-07T15:21:01+00:00"
+    "fetched_at": "2026-12-08T05:01:23+00:00"
    },
    "description": "Bei Vodafone arbeiten wir jeden Tag an einer besseren Zukunft. Für eine Welt, die besser vernetzt, inklusiver und nachhaltiger ist. Denn für uns ist Technologie nur so stark wie die Menschen, die sie nutzen. Sei dabei und lass uns gemeinsam die Welt von morgen gestalten.\n\n\nStudentische Aushilfe (m/w/d) für die Vodafone Dresden in (Dr.-Külz-Ring 15), in Teilzeit, befristet\nStellen-ID: 293743\nBundesland: Sachsen\n\nWas Dich erwartet:\n\n*  Du arbeitest daran Kund:innen und Interessent:innen zu begeistern, beraten sowie zu binden.\n*  Du eignest Dir tiefgehendes Produktwissen an, um unsere Kund:innen von uns überzeugen zu können.\n*  Du verantwortest Dein ergebnisorientiertes Handeln und findest die effizientesten Lösungen.\n*  Du setzt die individuellen Bedürfnisse unserer Kund:innen um.\n\nWas Dich auszeichnet:\n\n*  Immatrikulation an einer Hochschule oder Universität.\n*  Idealerweise Erfahrungen im Bereich Dienstleistung/Einzelhandel.\n*  Grundlegende Kenntnisse in der Technik.\n*  Interesse an der Telekommunikation und eine unstillbare Neugier auf neue Produkte/Technologien.\n*  Spaß am Verkauf.\n*  Verhandlungssichere Deutschkenntnisse nach GER.\n\nDeine Stärken und Erfahrungen zählen. Uns sind Vielfalt und gleiche Chancen wichtig. Wir freuen uns über Bewerbungen von Menschen mit Behinderung. Und beachten sie bei gleicher Eignung besonders.\n\n\nWas wir Dir bieten:\n\n*  Attraktive Vergütung und Altersvorsorge: Als Tarif-Mitarbeiter:in bekommst Du Urlaubs- und Weihnachtsgeld von uns. Und mit unserem Pensionsplan auch eine betriebliche Altersvorsorge.\n*  Weiterbildung: Du entscheidest, mit welchen unserer Lern- und Trainingsprogrammen Du Deine individuelle Entwicklung förderst.\n*  Work-Life-Balance: Ob Gesundheits- oder Achtsamkeitsprogramme - wir unterstützen Dich. Auch bei der Pflege von Angehörigen.\n*  Rabatte und Zusatzleistungen: Als Mitarbeiter:in bekommst Du besondere Angebote auf alle unsere Produkte für Mobilfunk, Festnetz, Internet und TV.\n\nWer wir sind:\nVodafone feiert und fördert Diversität und Inklusion. Wir sind so verschieden wie unsere Kund:innen und unsere Gesellschaft. Ob ethnische Herkunft, Hautfarbe, Alter, Geschlechtsidentität, sexuelle Orientierung, Behinderung, Religion, politische Zugehörigkeit, Gewerkschaftszugehörigkeit, Nationalität, Gesundheitszustand, soziale Herkunft oder kultureller Hintergrund: Bei Vodafone ist kein Platz für Diskriminierung.\n\n\neveryone.connected",
    "is_student_job": true,
@@ -3661,6 +3714,59 @@
    "initial": true
   },
   {
+   "id": "13635-d4763962_JB5304167-S",
+   "title": "Werkstudenten / Praktikanten (m/w/d)  Bauingenieurwesen oder Architektur",
+   "company": "ZETCON Ingenieure GmbH",
+   "city": "Dresden",
+   "district": "",
+   "plz": "01307",
+   "street": "",
+   "lat": 51.0526313,
+   "lon": 13.7705539,
+   "distance_km": 2,
+   "profession": "Architekt/in",
+   "type": "PRAKTIKUM_TRAINEE",
+   "hours_min": null,
+   "hours_max": null,
+   "hours_snippet": null,
+   "hours_estimated": false,
+   "dual_study": false,
+   "full_time": false,
+   "minijob": false,
+   "homeoffice": false,
+   "salary": null,
+   "start": "2026-12-07",
+   "published": "2026-12-07",
+   "updated": "2026-12-07T16:51:36.107",
+   "url": "https://www.jobexport.de/job/5304167.html?exp=81&cid=d4763962-c9ce-4ccb-8ca7-417871a221ff",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-d4763962_JB5304167-S",
+   "external": true,
+   "source": {
+    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-d4763962_JB5304167-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTM2MzUtZDQ3NjM5NjJfSkI1MzA0MTY3LVM=",
+    "reference": "13635-d4763962_JB5304167-S",
+    "published_by": "jobexport.de",
+    "published_by_url": "https://www.jobexport.de",
+    "direct": false,
+    "original_url": "https://www.jobexport.de/job/5304167.html?exp=81&cid=d4763962-c9ce-4ccb-8ca7-417871a221ff",
+    "original_site": "jobexport.de",
+    "fetched_at": "2026-12-08T05:01:23+00:00"
+   },
+   "description": "Ihre Aufgaben: • Mitarbeit in der Planung und Bauüberwachung von spannenden Projekten in den Lph 1-9\n • Unterstützung der Architekten und Projektingenieuren in einem unserer Handlungsfelder: - Architektur - Bahnbau - Bauen im Bestand\n • Bauwerkserhaltung\n • Bauwerksprüfung\n • Denkmalschutz - Erneuerbare Energien und Netzausbau\n • Industrieanlagen und Kraftwerke\n • Ingenieurbau\n • Ingenieurwasserbau\n • IT\n • Kaufmännischer Bereich\n • Kommunaler Bau - Planung\n • Projektmanagement\n • Straßen- und Brückenbau\n • Technische Gebäudeausrüstung\n • Tunnelausbau\n • Tief- und Tunnelbau\n • Umwelt- u. Abfallmanagement - Vermessung \n\nIhr Profil • Student (m/w/d) der Fachrichtung Bauingenieurwesen, Architektur oder vergleichbar\n • Gute analytische Fähigkeiten\n • Engagierte, Selbständige und strukturierte Arbeitsweise\n • Motivation und Zuverlässigkeit\n • Gute Kenntnisse der gängigen Office-Software\n\nZusatzinformationen Unsere Unternehmensausrichtung und spannende Projekte ermöglichen Ihre persönliche und berufliche Weiterentwicklung. Die praxisnahe Ausbildung von Jung- und Fachingenieuren und die Arbeit in interdisziplinären Teams sorgen für einen fortwährenden Wissenstransfer. Es erwartet Sie ein kollegiales Umfeld und die Übergabe von Verantwortung. Wir bilden unsere Mitarbeiterinnen und Mitarbeiter regelmäßig weiter, um unseren hohen Qualitätsanspruch gegenüber unseren Kunden zu erfüllen. Werden Sie Teil unserer dynamischen Unternehmensentwicklung, wir freuen uns auf Ihre Bewerbung! Bitte reichen Sie Ihre vollständigen Bewerbungsunterlagen, einschließlich eines Anschreibens, Lebenslaufs und relevanter Zeugnisse, über die Onlinebewerbung ein.",
+   "is_student_job": true,
+   "category": "Other",
+   "emoji": "✨",
+   "scores": {
+    "econ": 0.0,
+    "hours": 0.55,
+    "student": 1.0
+   },
+   "fit": 29,
+   "first_seen": "2026-12-08T05:01:23+00:00",
+   "initial": false
+  },
+  {
    "id": "14927-dz4nmm-S",
    "title": "Praktikum / Werkstudententätigkeit Auftragszentrum / Operative Logistik Sommersemester 2026",
    "company": "Eberspächer Gruppe GmbH & Co. KG",
@@ -3698,7 +3804,7 @@
     "direct": false,
     "original_url": "https://jobs4us.de/jobad/praktikum-werkstudententaetigkeit-auftragszentrum-operative-logistik-sommersemester-2026_dz4nmm",
     "original_site": "jobs4us.de",
-    "fetched_at": "2026-12-07T15:21:01+00:00"
+    "fetched_at": "2026-12-08T05:01:23+00:00"
    },
    "description": " Lösungen für Clean Mobility von Purem by Eberspächer: Als Spezialist für Abgasreinigungs- und Akustiksysteme gestalten wir die saubere und leise Mobilität der Zukunft. Unsere innovativen Produkte verbessern die Luftqualität und reduzieren Verkehrslärm nachhaltig. Als führender Global Player bieten wir Lösungen für alle bedeutenden Pkw- und Nutzfahrzeughersteller. Sie wollen die Mobilität von morgen mitgestalten? In einem innovativen Tochterunternehmen der Eberspächer Gruppe? Bei uns können und dürfen Sie. Denn wir sind beständig auf Zukunftskurs. Das bedeutet für Sie: spannende Aufgabengebiete, jede Menge Spielräume und vielfältige Entwicklungsmöglichkeiten. ",
    "is_student_job": true,
@@ -5622,5 +5728,5 @@
    "initial": true
   }
  ],
- "took_s": 6.5
+ "took_s": 5.1
 }
