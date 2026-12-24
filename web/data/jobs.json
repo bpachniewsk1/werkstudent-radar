@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23T21:19:33+00:00",
+ "updated_at": "2026-12-24T11:28:40+00:00",
  "radius": 40,
- "count": 119,
+ "count": 120,
  "jobs": [
   {
    "id": "11956-3103221796684400-S",
@@ -1062,6 +1062,59 @@
    "fit": 55,
    "first_seen": "2026-12-16T15:23:54+00:00",
    "initial": false
+  },
+  {
+   "id": "16818-100708099-S",
+   "title": "Werkstudent*in IT-Sicherheit (m/w/d)",
+   "company": "Secunet Security Networks AG",
+   "city": "Dresden",
+   "district": "",
+   "plz": "01067",
+   "street": "",
+   "lat": 51.0581627,
+   "lon": 13.7203963,
+   "distance_km": 3,
+   "profession": "IT-Fachwirt/in",
+   "type": "PRAKTIKUM_TRAINEE",
+   "hours_min": 20.0,
+   "hours_max": 20.0,
+   "hours_snippet": "nnst bei uns flexibel arbeiten und deinen Arbeitsalltag nach deinen Bedürfnissen gestalten – bei einer wöchentlichen Arbeitszeit von bis zu 20 Stunden und der Möglichkeit, im Mobile Office zu arbeiten.",
+   "hours_estimated": false,
+   "dual_study": false,
+   "full_time": true,
+   "minijob": false,
+   "homeoffice": false,
+   "salary": null,
+   "start": "2027-01-24",
+   "published": "2026-12-24",
+   "updated": "2026-12-24T07:02:41.974",
+   "url": "https://studyflix.de/jobs/angebote/402229?l=708099&utm_source=ba",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100708099-S",
+   "external": true,
+   "source": {
+    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16818-100708099-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTY4MTgtMTAwNzA4MDk5LVM=",
+    "reference": "16818-100708099-S",
+    "published_by": "Studyflix GmbH",
+    "published_by_url": "https://www.studyflix.de",
+    "direct": false,
+    "original_url": "https://studyflix.de/jobs/angebote/402229?l=708099&utm_source=ba",
+    "original_site": "studyflix.de",
+    "fetched_at": "2026-12-24T11:28:40+00:00"
+   },
+   "description": "Werkstudierendenstelle Werkstudent*in IT-Sicherheit (m/w/d)\nDu bist auf der Suche nach einer spannenden Herausforderung in der Informationssicherheit? Werde Teil unseres engagierten Teams im Bereich Management Systems &amp; Audit!\nIn dieser Rolle hast du die Möglichkeit, aktiv an der Weiterentwicklung von Werkzeugen für die Beratung im Bereich Informationssicherheit und Datenschutz mitzuwirken. Du wirst unser Security Awareness Vorgehensmodell unterstützen und hast die Chance, Fachthemen anschaulich in Foliensätzen aufzubereiten. Deine Perspektive zählt, und du wirst auch bei der Bearbeitung von Kundenanfragen punktuell Unterstützung leisten. Darüber hinaus nimmst du an internen Terminen teil, wie Tool-Vorstellungen und Webinaren, und hilfst uns, interne Veranstaltungen wie Teammeetings zu organisieren.\nWir suchen Auszubildende mit einem laufenden Studium, idealerweise mit einem Schwerpunkt in Kommunikation, Design, MINT-Fächern oder Betriebswirtschaft. Dein großes Interesse an Informationssicherheit, IT und Datenschutz ist für uns von großer Bedeutung. Du bist fit im Umgang mit Microsoft Office und hast vielleicht sogar Kenntnisse in Visual Basic? Perfekt! \nDarüber hinaus solltest du Spaß daran haben, dich in neue Themen einzuarbeiten und eine selbstständige Arbeitsweise mitbringen. Gute Kommunikationsfähigkeiten in Deutsch und Englisch runden dein Profil ab. Wenn du Freude daran hast, komplexe Inhalte anderen verständlich zu machen, bist du bei uns genau richtig!\nWir bieten dir die Möglichkeit, spannende Herausforderungen in einem harmonischen Team zu meistern und dich in einem abwechslungsreichen Themenfeld weiterzuentwickeln. Bei uns kannst du wertvolle Erfahrungen im Bereich IT-Sicherheit sammeln und deine eigene Expertise ausbauen. \nFreue dich auf eine attraktive, leistungsorientierte Vergütung sowie die Sicherheit und Annehmlichkeiten eines erfolgreichen Unternehmens. Du kannst bei uns flexibel arbeiten und deinen Arbeitsalltag nach deinen Bedürfnissen gestalten – bei einer wöchentlichen Arbeitszeit von bis zu 20 Stunden und der Möglichkeit, im Mobile Office zu arbeiten. \nWenn du in einem Umfeld arbeiten möchtest, das von Vertrauen und Fairness geprägt ist, freuen wir uns auf deine vollständige Bewerbung!",
+   "is_student_job": true,
+   "category": "Other",
+   "emoji": "✨",
+   "scores": {
+    "econ": 0.24,
+    "hours": 1.0,
+    "student": 1.0
+   },
+   "fit": 54,
+   "first_seen": "2026-10-05T13:16:11+00:00",
+   "initial": true
   },
   {
    "id": "10000-1206481696-S",
@@ -3470,9 +3523,9 @@
    "minijob": false,
    "homeoffice": false,
    "salary": null,
-   "start": "2026-12-01",
+   "start": "2026-12-24",
    "published": "2026-11-24",
-   "updated": "2026-12-01T07:04:30.893",
+   "updated": "2026-12-24T07:04:41.517",
    "url": "https://www.get-in-engineering.de/jobsuche/p288393?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-premium",
    "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13645-288393-S",
    "external": true,
@@ -3486,9 +3539,9 @@
     "direct": false,
     "original_url": "https://www.get-in-engineering.de/jobsuche/p288393?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-premium",
     "original_site": "get-in-engineering.de",
-    "fetched_at": "2026-12-01T06:53:15+00:00"
+    "fetched_at": "2026-12-24T11:28:40+00:00"
    },
-   "description": "**Werkstudent (m/w/d) Bauüberwachung und Kostenmanagement**\n\n## Verkehrs-, Tief- und Ingenieurbau\n\n[\n\n](https://www.iproconsult.com)\n\nDresden\n\nab sofort\n\nTeilzeit\n\nZur Verstärkung unseres Teams am Standort Dresden suchen wir einen engagierten **Werkstudenten** (m/w/d) zur Unterstützung im Bereich **Bauüberwachung** und **Kostenmanagement**. Sie wirken in abwechslungsreichen Infrastrukturprojekten mit – von kleineren Maßnahmen im innerstädtischen Umfeld bis hin zu größeren überregionalen Projekten.\n\nIhre Aufgaben\n\nSie unterstützen unser Baumanagement und die Bauüberwachung insbesondere bei:\n\n- der Erstellung von Leistungsverzeichnissen und Mengenermittlungen,\n- der Mitwirkung bei Vergabeverfahren, Angebotsprüfungen und -auswertungen,\n- der Unterstützung bei Aufgaben der fachlichen und technischen Bauüberwachung, insbesondere im Qualitäts-, Kosten- und Nachtragsmanagement,\n- der Vorbereitung, Begleitung und Dokumentation von Abstimmungen mit internen und externen Projektbeteiligten,\n- allgemeinen organisatorischen Tätigkeiten im Projekt- und Baumanagement\n\nEine feste Ansprechperson begleitet Sie während Ihrer Tätigkeit fachlich und organisatorisch und führt Sie systematisch in die jeweiligen Aufgabenbereiche ein.\n\nIhr Profil\n\n- Sie studieren Bauingenieurwesen mit baubezogenem Schwerpunkt, Infrastrukturmanagement, Verkehrswesen, Baumanagement oder einen vergleichbaren Studiengang. Idealerweise liegt Ihr fachlicher Schwerpunkt im Tief- und Straßenbau, Verkehrswegebau oder Ingenieurbau.\n- Sie interessieren sich für Kostenmanagement, Terminplanung sowie Ausschreibungs-, Vergabe- und Abrechnungsprozesse.\n- Idealerweise verfügen Sie über erste Kenntnisse im Umgang mit MS Office.\n- Sie arbeiten sorgfältig, strukturiert und zuverlässig.\n- Sie kommunizieren sicher in deutscher Sprache und arbeiten gern im Team.\n- Ein gültiger Führerschein der Klasse B ist wünschenswert.\n\nUnser Angebot\n\n- **Kooperation**: 400 Spezialisten an 12 nationalen und zwei internationalen Standorten\n- **Erfahrung**: über 70 Jahre innovative Planungskompetenz in Architektur und Ingenieurwesen\n- **Berufsperspektiven**: Weiterbildungen, Feedbackgespräche, Workshops, Aufstiegschancen zum Projektleiter und Führungsperson\n- **Umweltbewusstsein**: 30 % Zuschuss zum Deutschlandticket, JobRad (Fahrradleasing), Jobroller-Leasing, nachhaltiges Einkaufsmanagement\n- **Gesundheit**: 30 Tage Erholungsurlaub zzgl. vier Kulanztage, Vorsorgeuntersuchungen, diverse Mitarbeitervorteile, Zuschuss zum WELLPASS (Sportangebot)\n- **Gemeinschaft**: mehrmals jährlich stattfindende Firmenevents (6x fest geplant), individuelle Team-Ausflüge\n- **Moderne Arbeitsbedingungen**: Gleitzeit ohne Kernarbeitszeiten, mobiles Arbeiten, Zuschuss zu Kitagebühren, Rücksichtnahme auf Familien, 2-3 Personen-Büros mit ergonomischen Arbeitsplätzen\n\nUnser **Hauptsitz in Dresden** ist sehr gut an das öffentliche Verkehrsnetz angeschlossen und in wenigen Minuten von den Haltestellen Hauptbahnhof und Lennéplatz fußläufig erreichbar. Es gibt zahlreiche überdachte Fahrradstellplätze sowie einen abschließbaren Fahrradkeller. Für das leibliche Wohl sorgt mit abwechslungsreichen Speisen das firmeneigene Betriebsrestaurant.\n\nErfahren Sie mehr über uns: www.iproconsult.com/karriere\n\nKontakt\n\nJetzt bewerbenIhr Ansprechpartner für Rückfragen\n\nNils Gardlo\n\nTeam Personalwesen\n\nTel. +49 351 / 46 51 677\n\nIPROconsult GmbH  \n Schnorrstraße 70  \n 01069 Dresden",
+   "description": "Werkstudent (m/w/d) Bauüberwachung und Kostenmanagement\n\n## Verkehrs-, Tief- und Ingenieurbau\n\n(https://www.iproconsult.com)\n\nDresden\n\nab sofort\n\nTeilzeit\n\nZur Verstärkung unseres Teams am Standort Dresden suchen wir einen engagierten Werkstudenten (m/w/d) zur Unterstützung im Bereich Bauüberwachung und Kostenmanagement. Sie wirken in abwechslungsreichen Infrastrukturprojekten mit – von kleineren Maßnahmen im innerstädtischen Umfeld bis hin zu größeren überregionalen Projekten.\n\n## Ihre Aufgaben\n\nSie unterstützen unser Baumanagement und die Bauüberwachung insbesondere bei:\n\n- der Erstellung von Leistungsverzeichnissen und Mengenermittlungen,\n- der Mitwirkung bei Vergabeverfahren, Angebotsprüfungen und -auswertungen,\n- der Unterstützung bei Aufgaben der fachlichen und technischen Bauüberwachung, insbesondere im Qualitäts-, Kosten- und Nachtragsmanagement,\n- der Vorbereitung, Begleitung und Dokumentation von Abstimmungen mit internen und externen Projektbeteiligten,\n- allgemeinen organisatorischen Tätigkeiten im Projekt- und Baumanagement\n\nEine feste Ansprechperson begleitet Sie während Ihrer Tätigkeit fachlich und organisatorisch und führt Sie systematisch in die jeweiligen Aufgabenbereiche ein.\n\n## Ihr Profil\n\n- Sie studieren Bauingenieurwesen mit baubezogenem Schwerpunkt, Infrastrukturmanagement, Verkehrswesen, Baumanagement oder einen vergleichbaren Studiengang. Idealerweise liegt Ihr fachlicher Schwerpunkt im Tief- und Straßenbau, Verkehrswegebau oder Ingenieurbau.\n- Sie interessieren sich für Kostenmanagement, Terminplanung sowie Ausschreibungs-, Vergabe- und Abrechnungsprozesse.\n- Idealerweise verfügen Sie über erste Kenntnisse im Umgang mit MS Office.\n- Sie arbeiten sorgfältig, strukturiert und zuverlässig.\n- Sie kommunizieren sicher in deutscher Sprache und arbeiten gern im Team.\n- Ein gültiger Führerschein der Klasse B ist wünschenswert.\n\n## Unser Angebot\n\n- Kooperation: 400 Spezialisten an 12 nationalen und zwei internationalen Standorten\n- Erfahrung: über 70 Jahre innovative Planungskompetenz in Architektur und Ingenieurwesen\n- Berufsperspektiven: Weiterbildungen, Feedbackgespräche, Workshops, Aufstiegschancen zum Projektleiter und Führungsperson\n- Umweltbewusstsein: 30 % Zuschuss zum Deutschlandticket, JobRad (Fahrradleasing), Jobroller-Leasing, nachhaltiges Einkaufsmanagement\n- Gesundheit: 30 Tage Erholungsurlaub zzgl. vier Kulanztage, Vorsorgeuntersuchungen, diverse Mitarbeitervorteile, Zuschuss zum WELLPASS (Sportangebot)\n- Gemeinschaft: mehrmals jährlich stattfindende Firmenevents (6x fest geplant), individuelle Team-Ausflüge\n- Moderne Arbeitsbedingungen: Gleitzeit ohne Kernarbeitszeiten, mobiles Arbeiten, Zuschuss zu Kitagebühren, Rücksichtnahme auf Familien, 2-3 Personen-Büros mit ergonomischen Arbeitsplätzen\n\nUnser Hauptsitz in Dresden ist sehr gut an das öffentliche Verkehrsnetz angeschlossen und in wenigen Minuten von den Haltestellen Hauptbahnhof und Lennéplatz fußläufig erreichbar. Es gibt zahlreiche überdachte Fahrradstellplätze sowie einen abschließbaren Fahrradkeller. Für das leibliche Wohl sorgt mit abwechslungsreichen Speisen das firmeneigene Betriebsrestaurant.\n\nErfahren Sie mehr über uns: www.iproconsult.com/karriere\n\n## Kontakt\n\nIhr Ansprechpartner für Rückfragen\n\nNils Gardlo\n\nTeam Personalwesen\n\nTel. +49 351 / 46 51 677\n\nIPROconsult GmbH  \n Schnorrstraße 70  \n 01069 Dresden",
    "is_student_job": true,
    "category": "Other",
    "emoji": "✨",
@@ -6311,5 +6364,5 @@
    "initial": true
   }
  ],
- "took_s": 6.5
+ "took_s": 6.1
 }
