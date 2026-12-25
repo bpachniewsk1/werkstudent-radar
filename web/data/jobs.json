@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:30:58+00:00",
+ "updated_at": "2026-12-25T21:19:17+00:00",
  "radius": 40,
  "count": 120,
  "jobs": [
@@ -4986,59 +4986,6 @@
    "initial": false
   },
   {
-   "id": "19220-2eafeb0fd309741d-S",
-   "title": "Studentenjob im Verkauf 9 Std./Woche Teilzeit (m/w/d)",
-   "company": "Lidl Dienstleistung GmbH & Co. KG",
-   "city": "Dresden",
-   "district": "",
-   "plz": "01257",
-   "street": "Pirnaer Landstraße 183 a",
-   "lat": 51.00797182,
-   "lon": 13.835030242,
-   "distance_km": 9,
-   "profession": "Helfer/in - Verkauf",
-   "type": "PRAKTIKUM_TRAINEE",
-   "hours_min": 9.0,
-   "hours_max": 9.0,
-   "hours_snippet": "Studentenjob im Verkauf 9 Std./Woche Teilzeit (m/w/d).",
-   "hours_estimated": false,
-   "dual_study": false,
-   "full_time": false,
-   "minijob": false,
-   "homeoffice": false,
-   "salary": "16.08–20.02 €",
-   "start": "2026-12-15",
-   "published": "2026-12-15",
-   "updated": "2026-12-15T08:07:10.929",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-2eafeb0fd309741d-S",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-2eafeb0fd309741d-S",
-   "external": false,
-   "source": {
-    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-2eafeb0fd309741d-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTkyMjAtMmVhZmViMGZkMzA5NzQxZC1T",
-    "reference": "19220-2eafeb0fd309741d-S",
-    "published_by": "Schwarz IT KG",
-    "published_by_url": "https://it.schwarz/",
-    "direct": false,
-    "original_url": null,
-    "original_site": "arbeitsagentur.de",
-    "fetched_at": "2026-12-16T00:22:32+00:00"
-   },
-   "description": "### Einleitung\n\nWir finden, unsere Kunden verdienen nur das Beste. Dich zum Beispiel. Du erfüllst Kundenwünsche am laufenden Band und behältst als echtes Verkaufstalent immer den Überblick. Wir sind froh, dass du da bist, und zeigen dir das nicht nur über ein faires Gehalt, sondern auch durch ein faires Miteinander im Alltag.\n\n### Deine Aufgaben\n\n- Gemeinsam mit deinen Teamkollegen sorgst du für eine gepflegte Filiale und ein rundum gelungenes Einkaufserlebnis für unsere Kunden\n- Ob bei der Verräumung und ansprechender Präsentation der Ware, beim Backen oder beim Kassieren mit unseren modernen Kassensystemen: Du packst an und bist mit vollem Einsatz dabei\n- In der Scan&amp;Go-Zone stellst du die Funktionsfähigkeit sicher, begeisterst Kunden für das System und bietest Hilfestellung, um ein positives Einkaufserlebnis zu ermöglichen\n- Du prüfst den Wareneingang, unterstützt bei Inventurarbeiten und stehst unseren Kunden mit Rat und Tat zur Verfügung\n- Außerdem übernimmst du Lager- und Reinigungsarbeiten\n\n### Dein Profil\n\n- Eingeschriebener Student (Universität oder Hochschule)\n- Lust auf die dynamische Welt des Handels\n- Schnelle und effiziente Arbeitsweise sowie Anpassungsfähigkeit an wechselnde Aufgaben\n- Teamgeist, Freundlichkeit und Spaß am Umgang mit Menschen\n- Zuverlässigkeit und Bereitschaft zur Unterstützung in flexiblen Schichtmodellen in Absprache mit der Führungskraft\n\n### Wir bieten\n\n- Übertariflicher [Mindesteinstiegslohn](https://jobs.lidl.de/lidl-als-arbeitgeber/mindesteinstiegslohn) sowie Urlaubs- und Weihnachtsgeld\n- Exklusiver 5 % Einkaufsrabatt in unseren Filialen\n- Bezahlte Überstunden bei minutengenauer Zeiterfassung\n- Flexible Arbeitszeiten passend zu deinen Vorlesungsplänen\n- Weitere Leistungen gemäß Tarifvertrag (Zuschläge, Sonderurlaub, u.v.m.)\n- Intensive Einarbeitung mit Begleitung durch einen persönlichen Paten\n- Vielfältige betriebliche Gesundheitsangebote inklusive kostenloser psychologischer Beratung über Instahelp\n- Exklusive Konditionen für EGYM Wellpass\n- Vergünstigtes Deutschlandticket\n\n  \nWir legen Wert darauf, dass sich dein Einstieg bei uns lohnt! Mit attraktiven Benefits und einer Unternehmenskultur, die auf Zutrauen, Vielfalt und ein transparentes Gehaltssystem unabhängig vom Geschlecht setzt.\n\nHört sich gut an? Dann lass bald von dir hören!",
-   "is_student_job": true,
-   "category": "Other",
-   "emoji": "✨",
-   "scores": {
-    "econ": 0.08,
-    "hours": 0.25,
-    "student": 1.0
-   },
-   "fit": 26,
-   "first_seen": "2026-12-16T00:22:32+00:00",
-   "initial": false
-  },
-  {
    "id": "19220-8d3a89bd2c34bc28-S",
    "title": "Studentenjob im Verkauf 9 Std./Woche Teilzeit (m/w/d)",
    "company": "Lidl Dienstleistung GmbH & Co. KG",
@@ -5089,6 +5036,59 @@
    },
    "fit": 26,
    "first_seen": "2026-10-16T09:02:00+00:00",
+   "initial": false
+  },
+  {
+   "id": "19220-2eafeb0fd309741d-S",
+   "title": "Studentenjob im Verkauf 9 Std./Woche Teilzeit (m/w/d)",
+   "company": "Lidl Dienstleistung GmbH & Co. KG",
+   "city": "Dresden",
+   "district": "",
+   "plz": "01257",
+   "street": "Pirnaer Landstraße 183 a",
+   "lat": 51.00797182,
+   "lon": 13.835030242,
+   "distance_km": 9,
+   "profession": "Helfer/in - Verkauf",
+   "type": "PRAKTIKUM_TRAINEE",
+   "hours_min": 9.0,
+   "hours_max": 9.0,
+   "hours_snippet": "Studentenjob im Verkauf 9 Std./Woche Teilzeit (m/w/d).",
+   "hours_estimated": false,
+   "dual_study": false,
+   "full_time": false,
+   "minijob": false,
+   "homeoffice": false,
+   "salary": "16.08–20.02 €",
+   "start": "2026-12-15",
+   "published": "2026-12-15",
+   "updated": "2026-12-15T08:07:10.929",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-2eafeb0fd309741d-S",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-2eafeb0fd309741d-S",
+   "external": false,
+   "source": {
+    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19220-2eafeb0fd309741d-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTkyMjAtMmVhZmViMGZkMzA5NzQxZC1T",
+    "reference": "19220-2eafeb0fd309741d-S",
+    "published_by": "Schwarz IT KG",
+    "published_by_url": "https://it.schwarz/",
+    "direct": false,
+    "original_url": null,
+    "original_site": "arbeitsagentur.de",
+    "fetched_at": "2026-12-16T00:22:32+00:00"
+   },
+   "description": "### Einleitung\n\nWir finden, unsere Kunden verdienen nur das Beste. Dich zum Beispiel. Du erfüllst Kundenwünsche am laufenden Band und behältst als echtes Verkaufstalent immer den Überblick. Wir sind froh, dass du da bist, und zeigen dir das nicht nur über ein faires Gehalt, sondern auch durch ein faires Miteinander im Alltag.\n\n### Deine Aufgaben\n\n- Gemeinsam mit deinen Teamkollegen sorgst du für eine gepflegte Filiale und ein rundum gelungenes Einkaufserlebnis für unsere Kunden\n- Ob bei der Verräumung und ansprechender Präsentation der Ware, beim Backen oder beim Kassieren mit unseren modernen Kassensystemen: Du packst an und bist mit vollem Einsatz dabei\n- In der Scan&amp;Go-Zone stellst du die Funktionsfähigkeit sicher, begeisterst Kunden für das System und bietest Hilfestellung, um ein positives Einkaufserlebnis zu ermöglichen\n- Du prüfst den Wareneingang, unterstützt bei Inventurarbeiten und stehst unseren Kunden mit Rat und Tat zur Verfügung\n- Außerdem übernimmst du Lager- und Reinigungsarbeiten\n\n### Dein Profil\n\n- Eingeschriebener Student (Universität oder Hochschule)\n- Lust auf die dynamische Welt des Handels\n- Schnelle und effiziente Arbeitsweise sowie Anpassungsfähigkeit an wechselnde Aufgaben\n- Teamgeist, Freundlichkeit und Spaß am Umgang mit Menschen\n- Zuverlässigkeit und Bereitschaft zur Unterstützung in flexiblen Schichtmodellen in Absprache mit der Führungskraft\n\n### Wir bieten\n\n- Übertariflicher [Mindesteinstiegslohn](https://jobs.lidl.de/lidl-als-arbeitgeber/mindesteinstiegslohn) sowie Urlaubs- und Weihnachtsgeld\n- Exklusiver 5 % Einkaufsrabatt in unseren Filialen\n- Bezahlte Überstunden bei minutengenauer Zeiterfassung\n- Flexible Arbeitszeiten passend zu deinen Vorlesungsplänen\n- Weitere Leistungen gemäß Tarifvertrag (Zuschläge, Sonderurlaub, u.v.m.)\n- Intensive Einarbeitung mit Begleitung durch einen persönlichen Paten\n- Vielfältige betriebliche Gesundheitsangebote inklusive kostenloser psychologischer Beratung über Instahelp\n- Exklusive Konditionen für EGYM Wellpass\n- Vergünstigtes Deutschlandticket\n\n  \nWir legen Wert darauf, dass sich dein Einstieg bei uns lohnt! Mit attraktiven Benefits und einer Unternehmenskultur, die auf Zutrauen, Vielfalt und ein transparentes Gehaltssystem unabhängig vom Geschlecht setzt.\n\nHört sich gut an? Dann lass bald von dir hören!",
+   "is_student_job": true,
+   "category": "Other",
+   "emoji": "✨",
+   "scores": {
+    "econ": 0.08,
+    "hours": 0.25,
+    "student": 1.0
+   },
+   "fit": 26,
+   "first_seen": "2026-12-16T00:22:32+00:00",
    "initial": false
   },
   {
@@ -6364,5 +6364,5 @@
    "initial": true
   }
  ],
- "took_s": 3.5
+ "took_s": 4.4
 }
