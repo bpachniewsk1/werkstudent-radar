@@ -1,61 +1,8 @@
 {
- "updated_at": "2026-12-29T00:37:21+00:00",
+ "updated_at": "2026-12-29T12:32:31+00:00",
  "radius": 40,
- "count": 119,
+ "count": 117,
  "jobs": [
-  {
-   "id": "11956-3103221798412401-S",
-   "title": "B&W Handelsgesellschaft mbH: Werkstudent Buchhaltung/Finance/Accounting m/w/d",
-   "company": "B&W Handelsgesellschaft mbH",
-   "city": "Dresden",
-   "district": "",
-   "plz": "01099",
-   "street": "",
-   "lat": 51.0807352,
-   "lon": 13.7775671,
-   "distance_km": 1,
-   "profession": "Assistent/in/Fachkraft - Rechnungswesen",
-   "type": "PRAKTIKUM_TRAINEE",
-   "hours_min": 20.0,
-   "hours_max": 20.0,
-   "hours_snippet": "20h/Woche verfügbar - Du hast Interesse an Prozessen, Daten und digitalen Lösungen und möchtest Abläufe aktiv verbessern - Erfahrung mit Excel oder mit einem ERP- bzw. Buchhaltungssystem sind von Vorteil - Du arbeitest strukturiert, eigenständig und sorgfältig und kommunizierst klar ### Was dich bei uns erwartet - eine intensive Einarbeitung - Ein Aufgabenfeld mit echter Wirkung: Deine Ideen fließen direkt in Projekte ein, die unsere Finanzprozesse verbessern - Flexible Arbeitszeiten und die Möglichkeit, hybrid zu arbeiten - Einblick in Buchhaltung, Controlling und E-Commerce-Prozesse eines international wachsenden Unternehmens - Ein Team, das offen für Neues ist und dich von Beginn an einbindet - Faire Vergütung und Raum für Weiterentwicklung, z. B. in Richtung Controlling, Finanzanalyse oder Prozessautomatisierung Schlagworte: Buchhaltung, Rechnungswesen, Kontierung, Excel, ERP-System, Buchhaltungssystem, Umsatzsteuer-Voranmeldung, Monatsabschluss, Jahresabschluss, Reporting, Prozessautomatisierung, Controlling, Finanzanalyse, Stammdatenpflege, Prozessanalyse, Betriebswirtschaftslehre, Wirtschaftsinformatik, Finanzen, Studium, vergleichbarer Studiengang, Werkstudent, Werkstudent Buchhaltung, Werkstudent Finance, Werkstudent Accounting, Finance, Empfehlungsbund Quelle/Bewerbung via: [https://www.empfehlungsbund.de/jobs/310322/werkstudent-buchhaltung-strich-finance-strich-accounting-m-strich-w-strich-d](https://www.empfehlungsbund.de/jobs/310322/werkstudent-buchhaltung-strich-finance-strich-accounting-m-strich-w-strich-d#apply_form) #### Kurzinfo zum Unternehmen Wir sind ein europaweit agierender Onlinehändler für Elektronikzubehör, Elektronikersatzteile sowie für Verbrauchsmaterialien. Wir importieren kompatible, hochqualitative Produktlösungen und entwickeln und produzieren eigene innovative Produkte unter eigener Marke. Unsere Produkte sind preiswerte Alternativen zu überteuerten Ersatzteilen der Markenhersteller. Schlanke Prozesse im Unternehmen erlauben es uns, allein die Qualität und die Leistung des Produkts in den Fokus zu rücken und Kunden Lösungen zu bieten, die sich an ihren alltäglichen Problemen und Bedürfnissen orientieren.",
-   "hours_estimated": false,
-   "dual_study": false,
-   "full_time": false,
-   "minijob": false,
-   "homeoffice": true,
-   "salary": null,
-   "start": "2026-12-28",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T08:38:57.569",
-   "url": "https://www.empfehlungsbund.de/job/310322",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3103221798412401-S",
-   "external": true,
-   "source": {
-    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3103221798412401-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzEwMzIyMTc5ODQxMjQwMS1T",
-    "reference": "11956-3103221798412401-S",
-    "published_by": "Empfehlungsbund.de",
-    "published_by_url": "https://www.Empfehlungsbund.de",
-    "direct": false,
-    "original_url": "https://www.empfehlungsbund.de/job/310322",
-    "original_site": "empfehlungsbund.de",
-    "fetched_at": "2026-12-28T13:06:30+00:00"
-   },
-   "description": "### Deine Mission\n\n### Buchhaltung und Finanzprozesse\n\n- Unterstützung bei der laufenden Buchhaltung: Kontierung und Verbuchung von Eingangs- und Ausgangsrechnungen, Zahlungsabgleich und Offene-Posten-Pflege\n\n- Mitarbeit bei Monats- und Jahresabschlussprozessen, inklusive Abstimmungen und Klärung von Differenzen\n\n- Pflege und Prüfung von Stammdaten sowie Unterstützung bei der Umsatzsteuer-Voranmeldung\n\n- Mitwirkung bei der Abstimmung mit Marktplätzen, Zahlungsdienstleistern und Logistikpartnern\n\n### Automatisierung und Prozessgestaltung\n\n- Mitgestaltung von Automatisierungsprojekten im Finanzbereich, z. B. beim Abgleich von Zahlungen, Belegverarbeitung oder Reporting\n\n- Analyse bestehender Abläufe, Identifikation von Verbesserungspotenzialen und Ableitung konkreter Lösungsvorschläge\n\n- Unterstützung bei der Einführung und Pflege von Workflows und Tools in Zusammenarbeit mit IT und Fachbereichen\n\n- Erstellung von Dokumentationen für Prozesse, die du mitgestaltest\n\n### Dein Profil\n\n- Du studierst Betriebswirtschaftslehre, Wirtschaftsinformatik, Finanzen oder einen vergleichbaren Studiengang\n\n- Du hast erste Berührungspunkte mit Buchhaltung oder Rechnungswesen, idealerweise durch ein Praktikum oder eine frühere Werkstudententätigkeit\n\n- Du bist ca. 20h/Woche verfügbar\n\n- Du hast Interesse an Prozessen, Daten und digitalen Lösungen und möchtest Abläufe aktiv verbessern\n\n- Erfahrung mit Excel oder mit einem ERP- bzw. Buchhaltungssystem sind von Vorteil\n\n- Du arbeitest strukturiert, eigenständig und sorgfältig und kommunizierst klar\n\n### Was dich bei uns erwartet\n\n- eine intensive Einarbeitung\n\n- Ein Aufgabenfeld mit echter Wirkung: Deine Ideen fließen direkt in Projekte ein, die unsere Finanzprozesse verbessern\n\n- Flexible Arbeitszeiten und die Möglichkeit, hybrid zu arbeiten\n\n- Einblick in Buchhaltung, Controlling und E-Commerce-Prozesse eines international wachsenden Unternehmens\n\n- Ein Team, das offen für Neues ist und dich von Beginn an einbindet\n\n- Faire Vergütung und Raum für Weiterentwicklung, z. B. in Richtung Controlling, Finanzanalyse oder Prozessautomatisierung\n\n  \n  \nSchlagworte: Buchhaltung, Rechnungswesen, Kontierung, Excel, ERP-System, Buchhaltungssystem, Umsatzsteuer-Voranmeldung, Monatsabschluss, Jahresabschluss, Reporting, Prozessautomatisierung, Controlling, Finanzanalyse, Stammdatenpflege, Prozessanalyse, Betriebswirtschaftslehre, Wirtschaftsinformatik, Finanzen, Studium, vergleichbarer Studiengang, Werkstudent, Werkstudent Buchhaltung, Werkstudent Finance, Werkstudent Accounting, Finance, Empfehlungsbund  \nQuelle/Bewerbung via: [https://www.empfehlungsbund.de/jobs/310322/werkstudent-buchhaltung-strich-finance-strich-accounting-m-strich-w-strich-d](https://www.empfehlungsbund.de/jobs/310322/werkstudent-buchhaltung-strich-finance-strich-accounting-m-strich-w-strich-d#apply_form)  \n\n#### Kurzinfo zum Unternehmen\nWir sind ein europaweit agierender Onlinehändler für Elektronikzubehör, Elektronikersatzteile sowie für Verbrauchsmaterialien. Wir importieren kompatible, hochqualitative Produktlösungen und entwickeln und produzieren eigene innovative Produkte unter eigener Marke. Unsere Produkte sind preiswerte Alternativen zu überteuerten Ersatzteilen der Markenhersteller. Schlanke Prozesse im Unternehmen erlauben es uns, allein die Qualität und die Leistung des Produkts in den Fokus zu rücken und Kunden Lösungen zu bieten, die sich an ihren alltäglichen Problemen und Bedürfnissen orientieren.",
-   "is_student_job": true,
-   "category": "Finance & Controlling",
-   "emoji": "💶",
-   "scores": {
-    "econ": 1.0,
-    "hours": 1.0,
-    "student": 1.0
-   },
-   "fit": 100,
-   "first_seen": "2026-12-28T13:06:30+00:00",
-   "initial": false
-  },
   {
    "id": "10001-1003829445-S",
    "title": "Werkstudent Vertrieb & Business Development (m/w/d)",
@@ -1435,7 +1382,7 @@
    "initial": false
   },
   {
-   "id": "11956-3051071789077601-S",
+   "id": "11956-3051071798498801-S",
    "title": "Webneo GmbH - Wir sind Marketing: Werkstudent Designer – Mediengestalter Digital und Print (m/w/d)",
    "company": "Webneo GmbH - Wir sind Marketing",
    "city": "Dresden",
@@ -1456,23 +1403,23 @@
    "minijob": false,
    "homeoffice": true,
    "salary": "15.0–15.0 €",
-   "start": "2026-12-09",
-   "published": "2026-12-09",
-   "updated": "2026-12-09T07:16:42.061",
+   "start": "2026-12-29",
+   "published": "2026-12-29",
+   "updated": "2026-12-29T08:33:47.864",
    "url": "https://www.empfehlungsbund.de/job/305107",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3051071789077601-S",
+   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3051071798498801-S",
    "external": true,
    "source": {
     "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3051071789077601-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzA1MTA3MTc4OTA3NzYwMS1T",
-    "reference": "11956-3051071789077601-S",
+    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11956-3051071798498801-S",
+    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTE5NTYtMzA1MTA3MTc5ODQ5ODgwMS1T",
+    "reference": "11956-3051071798498801-S",
     "published_by": "Empfehlungsbund.de",
     "published_by_url": "https://www.Empfehlungsbund.de",
     "direct": false,
     "original_url": "https://www.empfehlungsbund.de/job/305107",
     "original_site": "empfehlungsbund.de",
-    "fetched_at": "2026-12-09T17:55:28+00:00"
+    "fetched_at": "2026-12-29T12:32:31+00:00"
    },
    "description": " **Der Job**\n\nUnser Agenturteam sucht Verstärkung an den Standorten Dresden & Leipzig und möchte dir ab sofort diese Chance bieten:&nbsp;**Werkstudent Design – Webdesign – Mediengestalter Digital und Print (m/w/d)**\n\nDer ideale Bewerber (m/w/d) nimmt folgende Mahlzeiten am Tag zu sich: Morgens der Blick auf aktuelle Webdesign-Trends im Netz, zum Mittag eine ausführliche Figma Session und abends ein paar Happen Videoerstellung mit smarten KI-Tools. Als Snack zwischendurch etwas Bildbearbeitung mit Photoshop und die lockere Abstimmung mit den Kollegen. Wenn es dir bei dieser Zusammenstellung nicht den Magen verdreht und du immer noch Hunger auf mehr hast, dann bist Du genau richtig bei uns!\n\n**Deine Motivation**\n\nUnsere Designer begleiten dich als Ansprechpartner und vermitteln dir unsere umfangreichen Erfahrungen im Design digitaler und analoger Medien. Du verbringst deine Zeit dabei nicht mit Kopieren und Kaffee kochen sondern arbeitest gemeinsam mit uns an echten Kundenprojekten mit. Als vollwertiges Mitglied unseres kreativen Teams wirst du einen Überblick über die Arbeit einer modernen Marketingagentur erhalten. Und mit deinem persönlichen Arbeitszeugnis erhältst du am Ende deines Studiums auch einen echten Beweis für die gewonnene Erfahrung und Projekte.\n\nAußerdem hast du die Möglichkeit dich als Trainee oder Junior Designer (m/w/d) für unser dynamisch wachsendes Unternehmen zu empfehlen!\n\n**Diese Vorteile erwarten dich**\n\n- Selbstständige Mitarbeit für unsere Kundenprojekte\n\n- Innovative Designs selber konzipieren und umsetzen\n\n- Mix aus digitalen und Print Projekten\n\n- Arbeit mit neuesten Design‑ und KI‑Tools\n\n- Entspannte Einarbeitung durch erfahrene Kollegen\n\n- Flexible Arbeitszeiten und 100% Remote möglich\n\n- Kostenfreie Sportangebote im Haus (Rückenkurse, Massagen etc.)\n\n- Kostenfreie Getränke, frisches Obst & Snacks\n\n- Kreatives, lockeres & hilfsbereites Team\n\n- Zentrale Lage im Herzen von Dresden & Leipzig\n\n- Gut erreichbar per ÖPNV (inkl. Fahrrad‑ & Auto‑Parkplatz)\n\n**Deine Vergütung**\n\nAls Werkstudent erhältst du eine Vergütung i.H.v. 15€ je Stunde (brutto). Außerdem hast du die Möglichkeit Bachelorand/Masterand und später sogar Teammitglied zu werden.\n\n**Deine Aufgaben**\n\n- Entwurf & Umsetzung verschiedenster Designs (mit unserer Unterstützung)\n\n- Schwerpunkt liegt auf Digital‑Projekten aber auch mit Print‑Anteil\n\n- Erstellung von Logos, Visuals für Social Media und Kampagnen, Newsletter etc.\n\n- Begleitung von Fotoshootings und Bildbearbeitung\n\n- Unterstützung bei Videoproduktionen und ‑Animationen\n\n- Unterstützung unserer Social‑Media‑Marketing‑Spezialisten\n\n**Unsere Vorstellungen**\n\n- Erfahrung in der Umsetzung von digitalen Designs, bestenfalls auch Print\n\n- Du bist kreativ, motiviert und hast Freude daran Neues zu erlernen\n\n- Du hast mindestens 6 Monate Zeit als Werkstudent/in um echte Designer‑Erfahrung zu sammeln\n\n- Digital‑Affinität und Erfahrung im Umgang mit KI‑Tools setzen wir voraus\n\n- Gute Kenntnisse im Umgang mit Adobe, Figma & Co. sollten bereits vorhanden sein, alles Weitere bringen wir dir gern bei!\n\n- Eine laufende Berufsausbildung oder ein Studium im Design‑Bereich\n\n**Jetzt bewerben!**\n\nHaben wir dich neugierig gemacht? Dann sende deine Bewerbungsunterlagen bitte ausschließlich digital an: Kontakt (über Bewerben-Kontaktformular) . Wir freuen uns auf dich!\n\n  \n  \nSchlagworte: Webdesign, Printdesign, Logoerstellung, Bildbearbeitung, Videoproduktion, Social Media Visuals, Figma, Adobe Creative Cloud, KI‑Tools, Animationen, Newsletter Design, Studium Design, Berufsausbildung Design, Studium Mediendesign, Ausbildung Mediengestalter, Design Hochschule, Werkstudent Designer, Trainee Designer, Junior Designer, Mediengestalter Digital und Print, Webdesigner, Empfehlungsbund  \nQuelle/Bewerbung via: [https://www.empfehlungsbund.de/jobs/305107/werkstudent-designer-mediengestalter-digital-und-print-m-strich-w-strich-d](https://www.empfehlungsbund.de/jobs/305107/werkstudent-designer-mediengestalter-digital-und-print-m-strich-w-strich-d#apply_form)  \n\n#### Kurzinfo zum Unternehmen\n\nAls Full-Service-Digitalagentur entwickeln wir Web-Projekte und setzen komplexe Marketing-Kampagnen für unsere Agenturkunden um. Denn in über 10 Jahren als Digitalagentur haben wir gelernt, dass Web-Projekte nur dann erfolgreich sein können, wenn sich durch erfolgreiches Marketing gegen ihren Wettbewerb behaupten kann.\n\n**Mit unserem Full-Service Ansatz können wir Sie zu folgenden Schwerpunkten beraten:**\n\n- Markenbildung | Marketingstrategie\n\n- Design | Webdesign\n\n- Onlineshops | Websites\n\n- Schnittstellen | Plugins\n\n- SEO | SEA\n\nMit unserem kreativen Agenturteam&nbsp;betreuen wir Digital-Projekte aus der DACH-Region ganzheitlich mit frischen Ideen und bewährten Methoden. Dabei sind wir die Augen und Ohren im Dschungel der Neuen Medien und prüfen Trends kritisch auf Nachhaltigkeit und Innovationskraft. Auf dieser Basis entwickeln wir individuelle Marketing-Strategien und setzen diese mit unserem Team erfolgreich um.\n\n**WEBneo - WIR SIND MARKETING!**\n\n",
    "is_student_job": true,
@@ -1484,7 +1431,7 @@
     "student": 1.0
    },
    "fit": 50,
-   "first_seen": "2026-12-09T17:55:28+00:00",
+   "first_seen": "2026-12-29T12:32:31+00:00",
    "initial": false
   },
   {
@@ -1697,59 +1644,6 @@
    },
    "fit": 44,
    "first_seen": "2026-12-04T08:56:45+00:00",
-   "initial": false
-  },
-  {
-   "id": "12322-QUTDLYCH6GVFT6LO-S",
-   "title": "Hilfskräfte (m/w/d) Studentenjob",
-   "company": "Walter-Fach-Kraft Dresden GmbH",
-   "city": "Wilsdruff",
-   "district": "",
-   "plz": "01723",
-   "street": "",
-   "lat": 51.052409124,
-   "lon": 13.525289382,
-   "distance_km": 17,
-   "profession": "Helfer/in - Fahrzeugbau und -instandhaltung",
-   "type": "ARBEIT",
-   "hours_min": 15.0,
-   "hours_max": 15.0,
-   "hours_snippet": "Hilfskräfte (m/w/d) Studentenjob Standort: Wilsdruff Anstellungsart(en): Schicht, Teilzeit - flexibel Arbeitszeit: 15 Stunden pro Woche Theorie trifft Praxis in Wilsdruff! Du willst neben dem Studium echtes Industrie-Feeling erleben und dein Budget aufbessern? Für unseren Kunden in der Automobilbranche haben wir den perfekten Einstieg für dich: Unterstütze als Hilfskraft (m/w/d) die Produktion und Logistik bei einfachen Anlerntätigkeiten und sammle wertvolle Praxiserfahrung direkt an modernen Produktionsanlagen. Deine Aufgaben als Hilfskraft (m/w/d): - Einlegetätigkeiten von Blechteilen in die Montageanlage - Optische Sichtkontrolle - Verpacken der Waren - einfache Lagerarbeiten Das zeichnet dich aus: - Begeisterung und Freude an einer Anlerntätigkeit an Produktionsmaschinen - Bereitschaft zur Schichtarbeit (Früh 6-14, Spät 14-22, Nacht 22-6 Uhr) - Spaß an der Arbeit in Team Wir bieten dir: - eine kurzfristige Beschäftigung mit 70 Tagen - eine pünktliche Lohnzahlung - Lohn ab 15,56 € / h, Steigerung durch Branchenzuschläge bis 16,91 € / h + Schichtzuschläge - flexible Einsätze - freundliche und professionelle Ansprechpartner Vorort Wir freuen uns auf dich Bewirb dich hier, per E-Mail an dresden@walterfachkraft.com oder telefonisch unter +49 351 250214-0. Wir stehen dir natürlich gerne für Fragen zur Verfügung und freuen uns darauf, dich kennenzulernen! Eine Bewerbung, viele Chancen: Wir berücksichtigen dich automatisch auch für andere passende Stellen. Abteilung(en): Gewerblich, Helfer, Produktion Tarifvertrag: GVP",
-   "hours_estimated": false,
-   "dual_study": false,
-   "full_time": false,
-   "minijob": false,
-   "homeoffice": false,
-   "salary": "15.56–16.91 €",
-   "start": "2026-12-01",
-   "published": "2026-12-01",
-   "updated": "2026-12-01T13:56:01.171",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12322-QUTDLYCH6GVFT6LO-S",
-   "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12322-QUTDLYCH6GVFT6LO-S",
-   "external": false,
-   "source": {
-    "description_from": "Bundesagentur für Arbeit (Jobsuche)",
-    "description_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12322-QUTDLYCH6GVFT6LO-S",
-    "api_url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v4/jobdetails/MTIzMjItUVVURExZQ0g2R1ZGVDZMTy1T",
-    "reference": "12322-QUTDLYCH6GVFT6LO-S",
-    "published_by": "walterfachkraft.de",
-    "published_by_url": "https://www.walterfachkraft.de",
-    "direct": false,
-    "original_url": null,
-    "original_site": "arbeitsagentur.de",
-    "fetched_at": "2026-12-02T07:58:53+00:00"
-   },
-   "description": "Die Walter-Fach-Kraft Gruppe:\nDie inhabergeführte Walter-Fach-Kraft Gruppe ist ein seit über 28 Jahren etabliertes und renommiertes mittelständisches Personaldienstleistungsunternehmen. Mit einem engagierten Team von über 1.000 Mitarbeitenden sind wir an nahezu 30 Standorten in Deutschland und Österreich vertreten. Unser Ziel ist es, Unternehmen und Bewerber erfolgreich zusammenzubringen, um langfristige Partnerschaften aufzubauen und gemeinsam nachhaltigen Erfolg zu sichern. Dabei legen wir großen Wert auf Qualität, Vertrauen und eine offene Kommunikation, um die individuellen Bedürfnisse unserer Kunden und Kandidaten (m/w/d) bestmöglich zu erfüllen.\n\nHilfskräfte (m/w/d) Studentenjob\n\nStandort: Wilsdruff\nAnstellungsart(en): Schicht, Teilzeit - flexibel\nArbeitszeit: 15 Stunden pro Woche\n\nTheorie trifft Praxis in Wilsdruff!\nDu willst neben dem Studium echtes Industrie-Feeling erleben und dein Budget aufbessern? Für unseren Kunden in der Automobilbranche haben wir den perfekten Einstieg für dich:\n\nUnterstütze als Hilfskraft (m/w/d) die Produktion und Logistik bei einfachen Anlerntätigkeiten und sammle wertvolle Praxiserfahrung direkt an modernen Produktionsanlagen.\n\nDeine Aufgaben als Hilfskraft (m/w/d):\n- Einlegetätigkeiten von Blechteilen in die Montageanlage\n- Optische Sichtkontrolle\n- Verpacken der Waren\n- einfache Lagerarbeiten\n\nDas zeichnet dich aus:\n- Begeisterung und Freude an einer Anlerntätigkeit an Produktionsmaschinen\n- Bereitschaft zur Schichtarbeit (Früh 6-14, Spät 14-22, Nacht 22-6 Uhr)\n- Spaß an der Arbeit in Team\n\nWir bieten dir: \n- eine kurzfristige Beschäftigung mit 70 Tagen\n- eine pünktliche Lohnzahlung\n- Lohn ab 15,56 € / h, Steigerung durch Branchenzuschläge bis 16,91 € / h + Schichtzuschläge\n- flexible Einsätze\n- freundliche und professionelle Ansprechpartner Vorort\n\nWir freuen uns auf dich\nBewirb dich hier, per E-Mail an dresden@walterfachkraft.com oder telefonisch unter +49 351 250214-0.\n\nWir stehen dir natürlich gerne für Fragen zur Verfügung und freuen uns darauf, dich kennenzulernen!\n\n\nEine Bewerbung, viele Chancen: Wir berücksichtigen dich automatisch auch für andere passende Stellen.\n\nAbteilung(en): Gewerblich, Helfer, Produktion\nTarifvertrag: GVP\n",
-   "is_student_job": true,
-   "category": "Finance & Controlling",
-   "emoji": "💶",
-   "scores": {
-    "econ": 0.1,
-    "hours": 0.8,
-    "student": 1.0
-   },
-   "fit": 41,
-   "first_seen": "2026-12-02T07:58:53+00:00",
    "initial": false
   },
   {
@@ -4530,9 +4424,9 @@
    "minijob": false,
    "homeoffice": false,
    "salary": null,
-   "start": "2026-12-18",
-   "published": "2026-12-18",
-   "updated": "2026-12-18T07:02:33.970",
+   "start": "2026-12-29",
+   "published": "2026-12-29",
+   "updated": "2026-12-29T07:02:25.863",
    "url": "https://jobs4us.de/jobad/praktikum-werkstudententaetigkeit-auftragszentrum-operative-logistik-sommersemester-2026_dz4nmm",
    "ba_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-dz4nmm-S",
    "external": true,
@@ -4546,7 +4440,7 @@
     "direct": false,
     "original_url": "https://jobs4us.de/jobad/praktikum-werkstudententaetigkeit-auftragszentrum-operative-logistik-sommersemester-2026_dz4nmm",
     "original_site": "jobs4us.de",
-    "fetched_at": "2026-12-18T10:33:06+00:00"
+    "fetched_at": "2026-12-29T12:32:31+00:00"
    },
    "description": " Lösungen für Clean Mobility von Purem by Eberspächer: Als Spezialist für Abgasreinigungs- und Akustiksysteme gestalten wir die saubere und leise Mobilität der Zukunft. Unsere innovativen Produkte verbessern die Luftqualität und reduzieren Verkehrslärm nachhaltig. Als führender Global Player bieten wir Lösungen für alle bedeutenden Pkw- und Nutzfahrzeughersteller. Sie wollen die Mobilität von morgen mitgestalten? In einem innovativen Tochterunternehmen der Eberspächer Gruppe? Bei uns können und dürfen Sie. Denn wir sind beständig auf Zukunftskurs. Das bedeutet für Sie: spannende Aufgabengebiete, jede Menge Spielräume und vielfältige Entwicklungsmöglichkeiten. ",
    "is_student_job": true,
@@ -4652,7 +4546,7 @@
     "direct": false,
     "original_url": "https://www.finest-jobs.com/stellenanzeige/Studentischer-Mitarbeiter-D-Im-Fachbereich-Tragwer-1211251?cp=BA",
     "original_site": "finest-jobs.com",
-    "fetched_at": "2026-12-29T00:37:21+00:00"
+    "fetched_at": "2026-12-29T12:32:31+00:00"
    },
    "description": "KREBS+KIEFER erbringt Planungsleistungen für anspruchsvollste Bauprojekte. Das Spektrum reicht dabei weit über die üblichen Ingenieurleistungen hinaus und begleitet den gesamten Lebenszyklus im Bauwesen - von der Idee über die Planung und Realisierung bis zum Erhalt. Etwa 800 Mitarbeitende an 15 Standorten bringen auf kurzen Wegen und unter persönlicher Betreuung ihr fachspezifisches Expertenwissen ein, um beste Lösungen für Kunden und Partner zu erzielen. Gemäß dem Firmenleitbild ,,DER ZUKUNFT RAUM GEBEN\" setzt das 1950 gegründete Unternehmen auf Innovation, Vielfalt und Kompetenz als Qualifikation.  Wir suchen dich als Studentischen Mitarbeiter (m/w/d) für unseren Fachbereich Tragwerksplanung am Standort Dresden. Deine Aufgaben: Mitarbeit in unseren Projektteams in der Tragwerksplanung von nachhaltigen Bauwerken im Neubau und Bestand Mitwirken bei statischen Berechnungen Erstellen von Entwurfs- und Positionsplänen (CAD) Unterstützen unserer Projektingenieure bei ingenieurtechnischen Kontrollen auf der Baustelle  Dein Profil: Du studierst Bauingenieurwesen ab dem 4. Semester Du möchtest während Deines Studiums Einblicke ins Berufsleben erhalten Du möchtest während Deines Studiums einer abwechslungsreichen Tätigkeit nachgehen Du interessierst Dich für technische Zusammenhänge Du bist zuverlässig Unsere Benefits: Auch als Azubi oder Student:in profitierst du bei uns von ausgewählten Benefits: Gute Erreichbarkeit - Ein moderner Bürostandort mit exzellenter Verkehrsanbindung erwartet dich. Unsere AKADEMIE - Wir bieten dir Schulungen, Workshops und Vorträge zu deiner fachlichen und persönlichen Entwicklung an. Weitere Benefits - Freue dich auf eine Ausbildung in einem sicheren und modernen Arbeitsumfeld. Für dein Wohlbefinden stellen wir dir kostenfrei Getränke und frisches Obst zur Verfügung. Gemeinsame Team-Events, Feiern und sportliche Aktivitäten fördern den Zusammenhalt und sorgen für ein angenehmes Miteinander - im Büro und darüber hinaus. Überzeugt? Wunderbar! Dann bewirb dich noch heute. Wir freuen uns auf deine Bewerbung.  Dein KREBS+KIEFER-Recruitingteam",
    "is_student_job": true,
@@ -6311,5 +6205,5 @@
    "initial": true
   }
  ],
- "took_s": 4.3
+ "took_s": 4.7
 }
